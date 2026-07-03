@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F0FDF4"/>
+  <rect x="50" y="50" width="500" height="700" rx="24" fill="#DCFCE7"/>
+  <circle cx="300" cy="250" r="90" fill="#86EFAC"/>
+  <ellipse cx="300" cy="450" rx="100" ry="120" fill="#86EFAC"/>
+  <text x="300" y="620" font-family="Arial" font-size="20" fill="#16A34A" text-anchor="middle" font-weight="bold">Dr. James Thompson</text>
+  <text x="300" y="650" font-family="Arial" font-size="14" fill="#16A34A" text-anchor="middle" opacity="0.6">Orthodontist</text>
+</svg>

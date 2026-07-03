@@ -1,0 +1,401 @@
+/* ============================================================
+   DENTINO — Animations & Transitions
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   Fade In Up (for scroll reveal)
+   ------------------------------------------------------------ */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ------------------------------------------------------------
+   Fade In Left
+   ------------------------------------------------------------ */
+.fade-in-left {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* ------------------------------------------------------------
+   Fade In Right
+   ------------------------------------------------------------ */
+.fade-in-right {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* ------------------------------------------------------------
+   Scroll Progress Bar
+   ------------------------------------------------------------ */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    z-index: 9999;
+    background: transparent;
+}
+
+.scroll-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--accent-gradient);
+    transition: width 0.1s linear;
+    will-change: width;
+}
+
+/* ------------------------------------------------------------
+   Zoom In (for CTA and featured content)
+   ------------------------------------------------------------ */
+.fade-in-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in-scale.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ------------------------------------------------------------
+   Slide Up Strong (for dramatic reveals)
+   ------------------------------------------------------------ */
+.slide-up {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slide-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ------------------------------------------------------------
+   Hero Entrance (on page load, not scroll)
+   ------------------------------------------------------------ */
+@keyframes heroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content.fade-in-left {
+    animation: heroEntrance 0.8s ease 0.2s both;
+}
+
+.hero-visual.fade-in-right {
+    animation: heroEntrance 0.8s ease 0.4s both;
+}
+
+/* ------------------------------------------------------------
+   Stagger delay for direct children in grids
+   ------------------------------------------------------------ */
+.features-grid > .fade-in-up:nth-child(1),
+.service-card:nth-child(1),
+.doctor-card:nth-child(1),
+.blog-card:nth-child(1) { transition-delay: 0.1s; }
+
+.features-grid > .fade-in-up:nth-child(2),
+.service-card:nth-child(2),
+.doctor-card:nth-child(2),
+.blog-card:nth-child(2) { transition-delay: 0.2s; }
+
+.features-grid > .fade-in-up:nth-child(3),
+.service-card:nth-child(3),
+.doctor-card:nth-child(3),
+.blog-card:nth-child(3) { transition-delay: 0.3s; }
+
+.features-grid > .fade-in-up:nth-child(4),
+.service-card:nth-child(4),
+.doctor-card:nth-child(4),
+.blog-card:nth-child(4) { transition-delay: 0.4s; }
+
+.service-card:nth-child(5) { transition-delay: 0.5s; }
+.service-card:nth-child(6) { transition-delay: 0.6s; }
+
+/* ------------------------------------------------------------
+   Stats counter entrance
+   ------------------------------------------------------------ */
+.about-stats.fade-in-up .stat-item {
+    transition-delay: calc(var(--stat-index, 0) * 0.15s);
+}
+
+.about-stats.fade-in-up .stat-item:nth-child(1) { --stat-index: 1; }
+.about-stats.fade-in-up .stat-item:nth-child(2) { --stat-index: 2; }
+.about-stats.fade-in-up .stat-item:nth-child(3) { --stat-index: 3; }
+
+/* ------------------------------------------------------------
+   Hero Image Floating Animation
+   ------------------------------------------------------------ */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.hero-image-wrapper {
+    animation: float 5s ease-in-out infinite;
+}
+
+/* ------------------------------------------------------------
+   Floating Card Entrance
+   ------------------------------------------------------------ */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.hero-floating-card {
+    animation: slideInUp 0.8s ease 0.5s both;
+}
+
+/* ------------------------------------------------------------
+   Button Ripple Effect
+   ------------------------------------------------------------ */
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+.ripple-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    width: 100px;
+    height: 100px;
+    transform: scale(0);
+    animation: ripple 0.6s ease-out;
+    pointer-events: none;
+}
+
+/* ------------------------------------------------------------
+   Counter Animation
+   ------------------------------------------------------------ */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-number.counted {
+    animation: countUp 0.4s ease both;
+}
+
+/* ------------------------------------------------------------
+   Pulse Animation for Play Button
+   ------------------------------------------------------------ */
+@keyframes pulse-ring {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 20px rgba(37, 99, 235, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+    }
+}
+
+.about-play-btn {
+    animation: pulse-ring 2s infinite;
+}
+
+/* ------------------------------------------------------------
+   Skeleton Loading (for lazy images)
+   ------------------------------------------------------------ */
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.image-skeleton {
+    background: linear-gradient(90deg, var(--dark-100) 25%, var(--gray-50) 50%, var(--dark-100) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+/* ------------------------------------------------------------
+   Navbar Slide Down
+   ------------------------------------------------------------ */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header.scrolled {
+    animation: slideDown 0.4s ease both;
+}
+
+/* ------------------------------------------------------------
+   Back to Top Entrance
+   ------------------------------------------------------------ */
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    70% {
+        transform: scale(0.9);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.back-to-top.visible {
+    animation: bounceIn 0.5s ease both;
+}
+
+/* ------------------------------------------------------------
+   Service Card Hover Glow
+   ------------------------------------------------------------ */
+.service-card::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.06) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+    pointer-events: none;
+}
+
+.service-card:hover::after {
+    width: 400px;
+    height: 400px;
+}
+
+/* ------------------------------------------------------------
+   Doctor Social Slide Up
+   ------------------------------------------------------------ */
+.doctor-social {
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ------------------------------------------------------------
+   Dot Active Transition
+   ------------------------------------------------------------ */
+.dot {
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ------------------------------------------------------------
+   Section Visible (subtle background transition)
+   ------------------------------------------------------------ */
+.section {
+    transition: background-color 0.8s ease;
+}
+
+.section-visible {
+    /* Background subtle shift handled by each section */
+}
+
+/* ------------------------------------------------------------
+   Footer entrance
+   ------------------------------------------------------------ */
+.footer-top.fade-in-up,
+.footer-bottom.fade-in-up {
+    transition-delay: 0.1s;
+}
+
+.footer-bottom.fade-in-up {
+    transition-delay: 0.3s;
+}
+
+/* ------------------------------------------------------------
+   Reduced Motion
+   ------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .fade-in-up,
+    .fade-in-left,
+    .fade-in-right {
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero-image-wrapper {
+        animation: none;
+    }
+
+    .hero-floating-card {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}

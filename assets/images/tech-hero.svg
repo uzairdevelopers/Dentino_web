@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <!-- 3D Scanner / CT machine -->
+  <g transform="translate(400,280)">
+    <ellipse cx="0" cy="0" rx="120" ry="80" fill="none" stroke="#93C5FD" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="80" ry="50" fill="none" stroke="#60A5FA" stroke-width="2"/>
+    <circle cx="0" cy="0" r="20" fill="#2563EB" opacity="0.8"/>
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF"/>
+    <!-- Scan lines -->
+    <line x1="-100" y1="-40" x2="100" y2="-40" stroke="#93C5FD" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-90" y1="-20" x2="90" y2="-20" stroke="#93C5FD" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-90" y1="20" x2="90" y2="20" stroke="#93C5FD" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-100" y1="40" x2="100" y2="40" stroke="#93C5FD" stroke-width="1.5" opacity="0.6"/>
+  </g>
+  <!-- X-ray image panel -->
+  <rect x="100" y="130" width="120" height="160" rx="8" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <rect x="110" y="140" width="100" height="140" rx="4" fill="#0F172A"/>
+  <!-- Teeth x-ray silhouette -->
+  <path d="M130,200 L130,240 Q135,250 140,240 L140,200 Z" fill="#475569" opacity="0.5"/>
+  <path d="M150,190 L150,245 Q155,255 160,245 L160,190 Z" fill="#475569" opacity="0.5"/>
+  <path d="M170,195 L170,242 Q175,252 180,242 L180,195 Z" fill="#475569" opacity="0.5"/>
+  <!-- Monitor/display -->
+  <rect x="580" y="130" width="140" height="100" rx="8" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <rect x="590" y="140" width="120" height="80" rx="4" fill="#0F172A"/>
+  <circle cx="630" cy="170" r="15" fill="#3B82F6" opacity="0.6"/>
+  <rect x="600" y="190" width="60" height="4" rx="2" fill="#3B82F6" opacity="0.4"/>
+  <rect x="600" y="200" width="40" height="4" rx="2" fill="#3B82F6" opacity="0.3"/>
+  <!-- Laser wand -->
+  <rect x="640" y="400" width="60" height="16" rx="8" fill="#2563EB"/>
+  <circle cx="675" cy="408" r="12" fill="#FBBF24" opacity="0.8"/>
+  <!-- Laser beam -->
+  <line x1="687" y1="408" x2="730" y2="408" stroke="#FBBF24" stroke-width="3" opacity="0.6"/>
+  <text x="400" y="560" font-family="Arial" font-size="14" fill="#2563EB" text-anchor="middle" opacity="0.5">Advanced Dental Technology</text>
+</svg>

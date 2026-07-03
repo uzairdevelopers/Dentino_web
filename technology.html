@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dentino Advanced Dental Technology - 3D imaging, digital X-rays, laser dentistry, intraoral scanners, and CAD/CAM for precise treatment.">
+    <meta name="keywords" content="dental technology, 3D imaging, digital x-ray, laser dentistry, CAD/CAM, intraoral scanner">
+    <meta name="author" content="Dentino">
+    <meta property="og:title" content="Our Technology — Dentino">
+    <meta property="og:description" content="Cutting-edge dental technology for precise, comfortable, and effective treatment.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-image.svg">
+    <title>Our Technology — Dentino</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/tooth-favicon.svg">
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- SCROLL PROGRESS BAR                                         -->
+    <!-- ============================================================ -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- BACK TO TOP BUTTON                                            -->
+    <!-- ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================ -->
+    <!-- HEADER / NAVIGATION                                          -->
+    <!-- ============================================================ -->
+    <header class="header" id="header">
+        <div class="nav-inner">
+            <nav class="navbar">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <span class="logo-text">Dentino</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="technology.html" class="nav-link active">Technology</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="patients.html" class="nav-link">Patients <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="nav-sign-in">Sign In</button>
+                    <a href="javascript:void(0)" class="nav-cta" data-modal="appointment">Book Appointment</a>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- TECHNOLOGY HERO                                              -->
+    <!-- ============================================================ -->
+    <section class="hero" id="tech-hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content fade-in-left">
+                    <span class="hero-badge">Cutting-Edge Technology</span>
+                    <h1 class="hero-title">
+                        The Future of Dentistry <span class="text-blue">Is Here Today</span>
+                    </h1>
+                    <p class="hero-description">
+                        At Dentino, we invest in the most advanced dental technology to deliver 
+                        precise diagnoses, faster treatments, and exceptional results — all while 
+                        keeping your comfort and safety at the forefront.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#tech-showcase" class="btn btn-primary hero-btn-primary">
+                            Explore Our Tech <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary hero-btn-secondary">
+                            <i class="fas fa-calendar-check"></i> Experience It
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-right">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/images/tech-hero.svg" alt="Advanced dental technology at Dentino" class="hero-image" loading="eager">
+                        <div class="hero-floating-card">
+                            <div class="floating-card-content">
+                                <p class="floating-card-title">Tech-Forward Care</p>
+                                <div class="floating-card-items">
+                                    <span><i class="fas fa-microscope"></i> 3D Imaging</span>
+                                    <span><i class="fas fa-x-ray"></i> Digital X-Rays</span>
+                                    <span><i class="fas fa-lightbulb"></i> Laser Precision</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TECH SHOWCASE                                              -->
+    <!-- ============================================================ -->
+    <section class="services section" id="tech-showcase">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Advanced Technology for <span class="text-blue">Better Dentistry</span></h2>
+                <p class="section-subtitle">
+                    From diagnosis to treatment, every step is enhanced by cutting-edge technology 
+                    that makes your visit safer, faster, and more comfortable.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon">
+                        <i class="fas fa-x-ray"></i>
+                    </div>
+                    <h3 class="service-title">Digital X-Rays</h3>
+                    <p class="service-text">Up to 99% less radiation than traditional film X-rays. Instant high-resolution images for accurate diagnosis with minimal environmental impact.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3 class="service-title">3D CBCT Imaging</h3>
+                    <p class="service-text">Cone Beam CT scans provide detailed 3D views of your teeth, jawbone, nerves, and sinuses — essential for implants, root canals, and surgical planning.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="service-title">Laser Dentistry</h3>
+                    <p class="service-text">Precise, minimally invasive laser treatment for gum disease, cavity detection, soft tissue procedures, and teeth whitening activation. Less pain, faster healing.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="service-title">Intraoral Scanners</h3>
+                    <p class="service-text">No more messy impressions! Our digital scanners create precise 3D models of your teeth in minutes for crowns, aligners, and veneers.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.5s;">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="service-title">CAD/CAM Technology</h3>
+                    <p class="service-text">Same-day crowns, veneers, and restorations designed and milled in our office. You walk out with a permanent restoration in a single visit.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.6s;">
+                    <div class="service-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3 class="service-title">Sedation Systems</h3>
+                    <p class="service-text">Advanced monitoring and delivery systems for nitrous oxide, oral sedation, and IV sedation. Your vital signs are tracked throughout your procedure.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.7s;">
+                    <div class="service-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3 class="service-title">Air Abrasion</h3>
+                    <p class="service-text">Needle-free cavity preparation using fine particle stream. Ideal for small cavities — no drilling, no anesthesia needed in many cases.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.8s;">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Digital Records</h3>
+                    <p class="service-text">Your health history, X-rays, photos, and treatment plans are securely stored digitally — accessible instantly and reducing paper waste.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.9s;">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Teledentistry</h3>
+                    <p class="service-text">Virtual consultations and follow-ups from the comfort of your home. Perfect for quick check-ins, treatment reviews, and emergency triage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TECH DETAIL: DIGITAL X-RAY                                 -->
+    <!-- ============================================================ -->
+    <section class="why-choose section">
+        <div class="container">
+            <div class="why-wrapper">
+                <div class="why-visual fade-in-left">
+                    <img src="assets/images/tech-digital.svg" alt="Digital X-Ray Technology" class="why-image" loading="lazy">
+                </div>
+                <div class="why-content fade-in-right">
+                    <h2 class="section-title text-left">Digital X-Rays: <span class="text-blue">Safer, Smarter</span></h2>
+                    <p class="why-text">
+                        We've replaced traditional film X-rays with advanced digital sensors that capture 
+                        crystal-clear images instantly. The benefits are remarkable.
+                    </p>
+                    <ul class="why-list">
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>99% Less Radiation</h4>
+                                <p>Our digital sensors require a fraction of the radiation of traditional X-rays.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>Instant Results</h4>
+                                <p>Images appear on screen immediately — no waiting for film development.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>Enhanced Diagnosis</h4>
+                                <p>Zoom, enhance, and adjust contrast to detect issues invisible to the naked eye.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>Eco-Friendly</h4>
+                                <p>No chemical processing or film waste — better for the planet.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TECH DETAIL: 3D CBCT                                       -->
+    <!-- ============================================================ -->
+    <section class="about section">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-content fade-in-left">
+                    <h2 class="section-title text-left">3D CBCT Imaging: <span class="text-blue">The Full Picture</span></h2>
+                    <p class="about-text">
+                        Cone Beam Computed Tomography (CBCT) gives us a complete 3D view of your 
+                        oral anatomy. Unlike traditional 2D X-rays, CBCT reveals bone density, 
+                        nerve pathways, sinus positions, and more with remarkable clarity.
+                    </p>
+                    <p class="about-text">
+                        This technology is invaluable for implant placement, root canal therapy, 
+                        wisdom tooth extraction, and TMJ assessment — allowing us to plan 
+                        treatments with unprecedented precision and safety.
+                    </p>
+                    <p class="about-text">
+                        The scan takes just 20-40 seconds, and the radiation dose is significantly 
+                        lower than a medical CT scan.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary">Schedule a Consultation <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="about-visual fade-in-right">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/tech-cbct.svg" alt="3D CBCT Imaging technology" class="about-image" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CTA BANNER                                                   -->
+    <!-- ============================================================ -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content fade-in-scale">
+                <div class="cta-icon">
+                    <i class="fas fa-microscope"></i>
+                </div>
+                <h2 class="cta-title">Experience Technology-Powered Dentistry</h2>
+                <p class="cta-text">
+                    See the difference that advanced technology makes. Book your appointment and 
+                    discover a new standard of dental care.
+                </p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-accent">Book Appointment <i class="fas fa-arrow-right"></i></a>
+                    <span class="cta-phone">
+                        <i class="fas fa-phone-alt"></i> (555) 123-4567
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- APPOINTMENT MODAL                                           -->
+    <!-- ============================================================ -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <h2 class="modal-title">Book Your <span class="text-blue">Appointment</span></h2>
+                <p class="modal-subtitle">Fill in your details and we'll confirm your visit within 2 hours.</p>
+            </div>
+            <form class="modal-form" id="appointmentForm" novalidate>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="apptName" name="name" placeholder="John Doe" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptEmail">Email <span class="required">*</span></label>
+                        <input type="email" id="apptEmail" name="email" placeholder="john@email.com" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptPhone">Phone <span class="required">*</span></label>
+                        <input type="tel" id="apptPhone" name="phone" placeholder="(555) 000-0000" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptService">Service <span class="required">*</span></label>
+                        <select id="apptService" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="preventive">Preventive Care</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="restorative">Restorative Dentistry</option>
+                            <option value="orthodontics">Orthodontics</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="whitening">Teeth Whitening</option>
+                            <option value="checkup">General Checkup</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptDate">Preferred Date <span class="required">*</span></label>
+                        <input type="date" id="apptDate" name="date" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptTime">Preferred Time</label>
+                        <select id="apptTime" name="time">
+                            <option value="">Select time</option>
+                            <option value="morning">Morning (8:00 – 12:00)</option>
+                            <option value="afternoon">Afternoon (12:00 – 16:00)</option>
+                            <option value="evening">Evening (16:00 – 18:00)</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="apptDoctor">Preferred Doctor</label>
+                    <select id="apptDoctor" name="doctor">
+                        <option value="">No preference</option>
+                        <option value="martinez">Dr. Sarah Martinez</option>
+                        <option value="thompson">Dr. James Thompson</option>
+                        <option value="park">Dr. Lisa Park</option>
+                        <option value="rivera">Dr. Michael Rivera</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="apptMessage">Additional Notes</label>
+                    <textarea id="apptMessage" name="message" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+                    <span class="error-message"></span>
+                </div>
+                <button type="submit" class="btn btn-primary modal-submit">
+                    <i class="fas fa-calendar-check"></i> Confirm Appointment
+                </button>
+            </form>
+            <div class="modal-footer-text">
+                <i class="fas fa-lock"></i> Your information is secure and will not be shared.
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                       -->
+    <!-- ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top fade-in-up">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <span class="logo-text">Dentino</span>
+                    </a>
+                    <p class="footer-about">
+                        Dentino is a modern dental clinic dedicated to providing advanced, compassionate care
+                        in a comfortable environment. Your smile is our masterpiece.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html#doctors">Our Team</a></li>
+                        <li><a href="patients.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Preventive Care</a></li>
+                        <li><a href="services.html">Cosmetic Dentistry</a></li>
+                        <li><a href="services.html">Restorative Dentistry</a></li>
+                        <li><a href="services.html">Orthodontics</a></li>
+                        <li><a href="services.html">Dental Implants</a></li>
+                        <li><a href="services.html">Teeth Whitening</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-col-newsletter">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-newsletter-text">Subscribe for dental tips, offers, and updates.</p>
+                    <form class="footer-newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in-up">
+                <p>&copy; 2026 <strong>Dentino</strong>. All rights reserved. | Designed with <i class="fas fa-heart"></i> for healthy smiles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT                                                   -->
+    <!-- ============================================================ -->
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/animation.js"></script>
+
+</body>
+</html>

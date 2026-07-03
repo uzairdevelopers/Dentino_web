@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bgGrad)"/>
+  <!-- Step 1 -->
+  <g transform="translate(133,150)">
+    <circle cx="0" cy="0" r="35" fill="#2563EB"/>
+    <text x="0" y="6" font-family="Arial" font-size="18" fill="white" text-anchor="middle" font-weight="bold">1</text>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="bold">Consultation</text>
+  </g>
+  <!-- Arrow 1 -->
+  <line x1="170" y1="150" x2="230" y2="150" stroke="#93C5FD" stroke-width="3" stroke-dasharray="6,4"/>
+  <polygon points="230,145 240,150 230,155" fill="#93C5FD"/>
+  <!-- Step 2 -->
+  <g transform="translate(400,150)">
+    <circle cx="0" cy="0" r="35" fill="#2563EB"/>
+    <text x="0" y="6" font-family="Arial" font-size="18" fill="white" text-anchor="middle" font-weight="bold">2</text>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="bold">Treatment</text>
+  </g>
+  <!-- Arrow 2 -->
+  <line x1="435" y1="150" x2="495" y2="150" stroke="#93C5FD" stroke-width="3" stroke-dasharray="6,4"/>
+  <polygon points="495,145 505,150 495,155" fill="#93C5FD"/>
+  <!-- Step 3 -->
+  <g transform="translate(666,150)">
+    <circle cx="0" cy="0" r="35" fill="#2563EB"/>
+    <text x="0" y="6" font-family="Arial" font-size="18" fill="white" text-anchor="middle" font-weight="bold">3</text>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="bold">Follow-up</text>
+  </g>
+  <!-- Connecting line at bottom -->
+  <text x="133" y="90" font-family="Arial" font-size="10" fill="#475569" text-anchor="middle">Assessment &amp; Planning</text>
+  <text x="400" y="90" font-family="Arial" font-size="10" fill="#475569" text-anchor="middle">Gentle &amp; Precise Care</text>
+  <text x="666" y="90" font-family="Arial" font-size="10" fill="#475569" text-anchor="middle">Recovery &amp; Support</text>
+</svg>

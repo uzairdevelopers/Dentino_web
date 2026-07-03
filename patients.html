@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dentino Patient Resources - Testimonials, new patient forms, insurance info, payment options, and smile gallery.">
+    <meta name="keywords" content="dental patient resources, new patient forms, dental insurance, testimonials, smile gallery">
+    <meta name="author" content="Dentino">
+    <meta property="og:title" content="For Our Patients — Dentino">
+    <meta property="og:description" content="Resources, testimonials, and everything you need for a seamless dental experience.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-image.svg">
+    <title>For Patients — Dentino</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/tooth-favicon.svg">
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- SCROLL PROGRESS BAR                                         -->
+    <!-- ============================================================ -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- BACK TO TOP BUTTON                                            -->
+    <!-- ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================ -->
+    <!-- HEADER / NAVIGATION                                          -->
+    <!-- ============================================================ -->
+    <header class="header" id="header">
+        <div class="nav-inner">
+            <nav class="navbar">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <span class="logo-text">Dentino</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="technology.html" class="nav-link">Technology</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="patients.html" class="nav-link active">Patients <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="nav-sign-in">Sign In</button>
+                    <a href="javascript:void(0)" class="nav-cta" data-modal="appointment">Book Appointment</a>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- PATIENTS HERO                                                -->
+    <!-- ============================================================ -->
+    <section class="hero" id="patients-hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content fade-in-left">
+                    <span class="hero-badge">For Our Patients</span>
+                    <h1 class="hero-title">
+                        Your Comfort, <span class="text-blue">Our Priority</span>
+                    </h1>
+                    <p class="hero-description">
+                        We believe that informed patients have the best experiences. Here you'll find 
+                        everything you need — from scheduling your first visit to understanding your 
+                        insurance and seeing what other patients are saying.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#testimonials" class="btn btn-primary hero-btn-primary">
+                            Read Reviews <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#patient-resources" class="btn btn-secondary hero-btn-secondary">
+                            <i class="fas fa-file-alt"></i> Patient Forms
+                        </a>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="trust-avatars">
+                            <div class="trust-avatar" style="background-image: url('assets/images/patient-1.svg');"></div>
+                            <div class="trust-avatar" style="background-image: url('assets/images/patient-2.svg');"></div>
+                            <div class="trust-avatar" style="background-image: url('assets/images/patient-3.svg');"></div>
+                            <div class="trust-avatar" style="background-image: url('assets/images/patient-4.svg');"></div>
+                            <div class="trust-avatar-more">+2k</div>
+                        </div>
+                        <div class="trust-info">
+                            <div class="trust-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="trust-text">Trusted by <strong>5,000+</strong> patients &nbsp;·&nbsp; <strong>4.9/5</strong> Rating</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-right">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/images/patients-hero.svg" alt="Happy Dentino patients" class="hero-image" loading="eager">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TESTIMONIALS SECTION                                         -->
+    <!-- ============================================================ -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">What Our <span class="text-blue">Patients</span> Say</h2>
+                <p class="section-subtitle">
+                    Don't take our word for it. Here's what our patients have to say about their experience at Dentino.
+                </p>
+            </div>
+            <div class="testimonials-slider fade-in-up">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "I've never felt more comfortable at a dentist's office. The team at Dentino made
+                            me feel at ease from the moment I walked in. My smile has never looked better!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background-image: url('assets/images/patient-1.svg');"></div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">Sarah Johnson</h4>
+                                <p class="testimonial-role">Marketing Executive</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The technology they use is incredible. My Invisalign treatment was faster than
+                            I expected and the results are perfect. Highly recommend Dentino to everyone."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background-image: url('assets/images/patient-2.svg');"></div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">Michael Chen</h4>
+                                <p class="testimonial-role">Software Engineer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "I was terrified of dentists until I came to Dentino. Dr. Martinez and her team
+                            are so gentle and understanding. Now I actually look forward to my appointments!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background-image: url('assets/images/patient-3.svg');"></div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">Emily Rodriguez</h4>
+                                <p class="testimonial-role">Teacher</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The cosmetic dentistry work Dentino did on my veneers is nothing short of art.
+                            I smile confidently now in every meeting and photo. Worth every penny!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background-image: url('assets/images/patient-4.svg');"></div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">James Wilson</h4>
+                                <p class="testimonial-role">Business Owner</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "As a busy mom of three, I appreciate how efficient and friendly Dentino is. 
+                            They get us all in and out without compromising on quality care. Love this place!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background-image: url('assets/images/patient-1.svg');"></div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">Amanda Foster</h4>
+                                <p class="testimonial-role">Mother of Three</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 6 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "I had a dental emergency on a Saturday and Dentino saw me within an hour. 
+                            The care was exceptional and they saved my tooth. Forever grateful!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background-image: url('assets/images/patient-2.svg');"></div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">David Kim</h4>
+                                <p class="testimonial-role">Real Estate Agent</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-controls">
+                    <button class="testimonial-btn testimonial-btn-prev" id="testimonialPrev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                        <span class="dot" data-index="3"></span>
+                        <span class="dot" data-index="4"></span>
+                        <span class="dot" data-index="5"></span>
+                    </div>
+                    <button class="testimonial-btn testimonial-btn-next" id="testimonialNext" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SMILE GALLERY                                               -->
+    <!-- ============================================================ -->
+    <section class="services section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Our Smile <span class="text-blue">Gallery</span></h2>
+                <p class="section-subtitle">
+                    Real smiles from real patients. See the transformative results we've achieved.
+                </p>
+            </div>
+            <div class="services-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="service-card fade-in-up" style="transition-delay: 0.1s; padding: 0; overflow: hidden;">
+                    <img src="assets/images/patients-smile.svg" alt="Smile transformation" style="width: 100%; height: 200px; object-fit: cover; background: var(--light-blue);">
+                    <div style="padding: 20px;">
+                        <h3 class="service-title" style="font-size: var(--font-size-base);">Cosmetic Makeover</h3>
+                        <p class="service-text" style="font-size: var(--font-size-xs);">Veneers &amp; whitening</p>
+                    </div>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.2s; padding: 0; overflow: hidden;">
+                    <img src="assets/images/patients-smile.svg" alt="Smile transformation" style="width: 100%; height: 200px; object-fit: cover; background: var(--light-blue);">
+                    <div style="padding: 20px;">
+                        <h3 class="service-title" style="font-size: var(--font-size-base);">Invisalign Results</h3>
+                        <p class="service-text" style="font-size: var(--font-size-xs);">Before &amp; after alignment</p>
+                    </div>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.3s; padding: 0; overflow: hidden;">
+                    <img src="assets/images/patients-smile.svg" alt="Smile transformation" style="width: 100%; height: 200px; object-fit: cover; background: var(--light-blue);">
+                    <div style="padding: 20px;">
+                        <h3 class="service-title" style="font-size: var(--font-size-base);">Full Mouth Rehab</h3>
+                        <p class="service-text" style="font-size: var(--font-size-xs);">Crowns &amp; implants</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;" class="fade-in-up">
+                <a href="contact.html" class="btn btn-primary">Start Your Transformation <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- PATIENT RESOURCES                                           -->
+    <!-- ============================================================ -->
+    <section class="why-choose section" id="patient-resources">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Patient <span class="text-blue">Resources</span></h2>
+                <p class="section-subtitle">
+                    Everything you need to prepare for your visit and make the most of your dental care.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 class="feature-title">New Patient Forms</h3>
+                    <p class="feature-text">Download and fill out your forms before your visit to save time. We also have tablets available in the office.</p>
+                    <a href="contact.html" class="service-link" style="margin-top: 12px; display: inline-flex;">Download Forms <i class="fas fa-download"></i></a>
+                </div>
+                <div class="feature-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="feature-title">Insurance Information</h3>
+                    <p class="feature-text">We accept most major PPO plans. Our team will verify your benefits and explain your coverage before treatment.</p>
+                    <a href="patients.html#faq" class="service-link" style="margin-top: 12px; display: inline-flex;">Insurance Guide <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="feature-title">Payment Options</h3>
+                    <p class="feature-text">Flexible financing through CareCredit, cash, credit cards, and in-house payment plans. We work with your budget.</p>
+                    <a href="contact.html" class="service-link" style="margin-top: 12px; display: inline-flex;">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Visit Preparation</h3>
+                    <p class="feature-text">What to bring, what to expect, and how to prepare for your first appointment. We make it stress-free.</p>
+                    <a href="patients.html#faq" class="service-link" style="margin-top: 12px; display: inline-flex;">Prepare for Visit <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- FAQ SECTION                                                  -->
+    <!-- ============================================================ -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Patient <span class="text-blue">FAQs</span></h2>
+                <p class="section-subtitle">
+                    Common questions about visiting Dentino. We're here to make your experience seamless.
+                </p>
+            </div>
+            <div class="faq-container fade-in-up">
+                <div class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">
+                        <span>What should I bring to my first appointment?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer" style="max-height: 200px;">
+                        <p>Please bring your photo ID, insurance card, a list of any medications you're taking, and completed new patient forms if you downloaded them. Arriving 15 minutes early helps us get you checked in smoothly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How long does a first visit take?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A comprehensive first visit typically takes 60-90 minutes. This includes a full exam, digital X-rays, oral cancer screening, professional cleaning, and a consultation with your dentist to discuss findings and recommendations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do you accept my insurance?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept most PPO dental insurance plans. Call us at (555) 123-4567 with your insurance information and we'll verify your benefits before your visit. We also offer flexible financing for those without insurance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What if I have dental anxiety?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You're not alone — many of our patients experience dental anxiety. We offer multiple sedation options (nitrous oxide, oral sedation, IV sedation) and our team is trained in gentle, patient-centered care. Let us know how we can help you feel more comfortable.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can my whole family be seen at Dentino?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! We provide comprehensive care for patients of all ages — from toddlers to seniors. We can often schedule multiple family members in back-to-back appointments for convenience.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do I cancel or reschedule an appointment?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We ask for 24-hour notice for cancellations or rescheduling. You can call our office at (555) 123-4567 or reply to your appointment reminder email. We understand emergencies happen and work with you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CTA BANNER                                                   -->
+    <!-- ============================================================ -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content fade-in-scale">
+                <div class="cta-icon">
+                    <i class="fas fa-smile"></i>
+                </div>
+                <h2 class="cta-title">Join Our Family of Happy Patients</h2>
+                <p class="cta-text">
+                    Ready to experience the Dentino difference? Schedule your first visit today.
+                </p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-accent">Book Appointment <i class="fas fa-arrow-right"></i></a>
+                    <span class="cta-phone">
+                        <i class="fas fa-phone-alt"></i> (555) 123-4567
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- APPOINTMENT MODAL                                           -->
+    <!-- ============================================================ -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <h2 class="modal-title">Book Your <span class="text-blue">Appointment</span></h2>
+                <p class="modal-subtitle">Fill in your details and we'll confirm your visit within 2 hours.</p>
+            </div>
+            <form class="modal-form" id="appointmentForm" novalidate>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="apptName" name="name" placeholder="John Doe" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptEmail">Email <span class="required">*</span></label>
+                        <input type="email" id="apptEmail" name="email" placeholder="john@email.com" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptPhone">Phone <span class="required">*</span></label>
+                        <input type="tel" id="apptPhone" name="phone" placeholder="(555) 000-0000" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptService">Service <span class="required">*</span></label>
+                        <select id="apptService" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="preventive">Preventive Care</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="restorative">Restorative Dentistry</option>
+                            <option value="orthodontics">Orthodontics</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="whitening">Teeth Whitening</option>
+                            <option value="checkup">General Checkup</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptDate">Preferred Date <span class="required">*</span></label>
+                        <input type="date" id="apptDate" name="date" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptTime">Preferred Time</label>
+                        <select id="apptTime" name="time">
+                            <option value="">Select time</option>
+                            <option value="morning">Morning (8:00 – 12:00)</option>
+                            <option value="afternoon">Afternoon (12:00 – 16:00)</option>
+                            <option value="evening">Evening (16:00 – 18:00)</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="apptDoctor">Preferred Doctor</label>
+                    <select id="apptDoctor" name="doctor">
+                        <option value="">No preference</option>
+                        <option value="martinez">Dr. Sarah Martinez</option>
+                        <option value="thompson">Dr. James Thompson</option>
+                        <option value="park">Dr. Lisa Park</option>
+                        <option value="rivera">Dr. Michael Rivera</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="apptMessage">Additional Notes</label>
+                    <textarea id="apptMessage" name="message" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+                    <span class="error-message"></span>
+                </div>
+                <button type="submit" class="btn btn-primary modal-submit">
+                    <i class="fas fa-calendar-check"></i> Confirm Appointment
+                </button>
+            </form>
+            <div class="modal-footer-text">
+                <i class="fas fa-lock"></i> Your information is secure and will not be shared.
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                       -->
+    <!-- ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top fade-in-up">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <span class="logo-text">Dentino</span>
+                    </a>
+                    <p class="footer-about">
+                        Dentino is a modern dental clinic dedicated to providing advanced, compassionate care
+                        in a comfortable environment. Your smile is our masterpiece.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html#doctors">Our Team</a></li>
+                        <li><a href="patients.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Preventive Care</a></li>
+                        <li><a href="services.html">Cosmetic Dentistry</a></li>
+                        <li><a href="services.html">Restorative Dentistry</a></li>
+                        <li><a href="services.html">Orthodontics</a></li>
+                        <li><a href="services.html">Dental Implants</a></li>
+                        <li><a href="services.html">Teeth Whitening</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-col-newsletter">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-newsletter-text">Subscribe for dental tips, offers, and updates.</p>
+                    <form class="footer-newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in-up">
+                <p>&copy; 2026 <strong>Dentino</strong>. All rights reserved. | Designed with <i class="fas fa-heart"></i> for healthy smiles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT                                                   -->
+    <!-- ============================================================ -->
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/animation.js"></script>
+
+</body>
+</html>

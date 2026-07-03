@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <!-- Happy patients group -->
+  <!-- Patient 1 -->
+  <g transform="translate(250,280)">
+    <circle cx="0" cy="-40" r="30" fill="#60A5FA"/>
+    <circle cx="-8" cy="-48" r="4" fill="#1E293B"/>
+    <circle cx="8" cy="-48" r="4" fill="#1E293B"/>
+    <path d="M-12,-35 Q0,-25 12,-35" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-25" y="-10" width="50" height="70" rx="8" fill="#93C5FD"/>
+    <rect x="-20" y="5" width="40" height="8" rx="4" fill="#60A5FA"/>
+  </g>
+  <!-- Patient 2 -->
+  <g transform="translate(400,300)">
+    <circle cx="0" cy="-40" r="30" fill="#3B82F6"/>
+    <circle cx="-8" cy="-48" r="4" fill="#1E293B"/>
+    <circle cx="8" cy="-48" r="4" fill="#1E293B"/>
+    <path d="M-12,-35 Q0,-25 12,-35" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-25" y="-10" width="50" height="70" rx="8" fill="#BFDBFE"/>
+    <rect x="-20" y="5" width="40" height="8" rx="4" fill="#93C5FD"/>
+  </g>
+  <!-- Patient 3 -->
+  <g transform="translate(550,280)">
+    <circle cx="0" cy="-40" r="30" fill="#60A5FA"/>
+    <circle cx="-8" cy="-48" r="4" fill="#1E293B"/>
+    <circle cx="8" cy="-48" r="4" fill="#1E293B"/>
+    <path d="M-12,-35 Q0,-25 12,-35" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-25" y="-10" width="50" height="70" rx="8" fill="#93C5FD"/>
+    <rect x="-20" y="5" width="40" height="8" rx="4" fill="#60A5FA"/>
+  </g>
+  <!-- Large star -->
+  <g transform="translate(400,460)">
+    <polygon points="0,-25 8,-8 25,-8 12,5 16,22 0,12 -16,22 -12,5 -25,-8 -8,-8" fill="#FBBF24" opacity="0.6"/>
+  </g>
+  <!-- Small stars -->
+  <polygon points="180,200 185,192 195,192 188,198 190,208 180,202 170,208 172,198 165,192 175,192" fill="#FBBF24" opacity="0.4"/>
+  <polygon points="620,200 625,192 635,192 628,198 630,208 620,202 610,208 612,198 605,192 615,192" fill="#FBBF24" opacity="0.4"/>
+  <polygon points="660,440 665,432 675,432 668,438 670,448 660,442 650,448 652,438 645,432 655,432" fill="#FBBF24" opacity="0.4"/>
+  <text x="400" y="560" font-family="Arial" font-size="14" fill="#2563EB" text-anchor="middle" opacity="0.5">Our Happy Patients</text>
+</svg>

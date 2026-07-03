@@ -1,0 +1,648 @@
+/* ============================================================
+   DENTINO — Responsive Styles
+   ============================================================
+   Breakpoints:
+   - Desktop: 1440px+
+   - Laptop: 1024px
+   - Tablet: 768px
+   - Mobile: 480px
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   Laptop (up to 1200px)
+   ------------------------------------------------------------ */
+@media screen and (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-4xl);
+    }
+
+    .section-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+}
+
+/* ------------------------------------------------------------
+   Laptop Small (up to 1024px)
+   ------------------------------------------------------------ */
+@media screen and (max-width: 1024px) {
+    .container {
+        max-width: 100%;
+        padding: 0 32px;
+    }
+
+    .hero-wrapper {
+        grid-template-columns: 1fr;
+        gap: 48px;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        order: 1;
+    }
+
+    .hero-visual {
+        order: 0;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-trust {
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-4xl);
+    }
+
+    .hero-floating-card {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -20px;
+    }
+
+    .about-wrapper {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .section-title.text-left {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .why-wrapper {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .why-text {
+        max-width: 100%;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image-wrapper {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+/* ------------------------------------------------------------
+   Tablet (up to 768px)
+   ------------------------------------------------------------ */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .section {
+        padding: 80px 0;
+    }
+
+    .section-header {
+        margin-bottom: 40px;
+    }
+
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .section-subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    /* Navigation */
+    .header {
+        padding: 10px 16px;
+    }
+
+    .header.scrolled {
+        padding: 6px 16px;
+    }
+
+    .header .nav-inner {
+        padding: 0 16px;
+        height: 56px;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        flex-direction: column;
+        background: linear-gradient(180deg, #1A1117 0%, #2A1A22 100%);
+        border-left: 1px solid var(--nav-border);
+        padding: 100px 28px 40px;
+        gap: 4px;
+        transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: -8px 0 40px rgba(0, 0, 0, 0.4);
+        z-index: 1000;
+        overflow-y: auto;
+        display: flex;
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .nav-link {
+        font-size: 16px;
+        padding: 14px 16px;
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .nav-link:hover {
+        background: rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-menu .nav-link {
+        justify-content: space-between;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-sign-in {
+        display: none;
+    }
+
+    .mobile-cta-wrap {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 16px;
+        padding-top: 20px;
+        border-top: 1px solid var(--nav-border);
+    }
+
+    .mobile-cta-wrap .nav-cta {
+        display: flex;
+        justify-content: center;
+        padding: 14px 24px;
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .mobile-cta-wrap .nav-sign-in {
+        display: flex;
+        justify-content: center;
+        padding: 12px 24px;
+        font-size: 15px;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 12px;
+    }
+
+    .mobile-cta-wrap .nav-sign-in:hover {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Hero */
+    .hero {
+        padding: 120px 0 60px;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .hero-badge {
+        font-size: var(--font-size-xs);
+    }
+
+    .hero-description {
+        font-size: var(--font-size-base);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .hero-btn-primary,
+    .hero-btn-secondary {
+        width: 100%;
+        max-width: 320px;
+        justify-content: center;
+    }
+
+    .hero-trust {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-floating-card {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        transform: none;
+        margin: -40px auto 0;
+        max-width: 280px;
+    }
+
+    .hero-image-wrapper {
+        animation: none;
+    }
+
+    /* Features */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .feature-card {
+        padding: 28px 24px;
+    }
+
+    /* About */
+    .about-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .stat-item {
+        padding: 16px 12px;
+    }
+
+    .stat-number {
+        font-size: var(--font-size-3xl);
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* CTA */
+    .cta-banner {
+        padding: 64px 0;
+    }
+
+    .cta-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .cta-text {
+        font-size: var(--font-size-base);
+    }
+
+    .cta-actions {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .cta-phone {
+        font-size: var(--font-size-base);
+    }
+
+    /* Testimonials */
+    .testimonial-card {
+        padding: 24px;
+    }
+
+    .testimonial-text {
+        font-size: var(--font-size-base);
+    }
+
+    /* Why Choose */
+    .why-list {
+        gap: 16px;
+    }
+
+    /* Doctors */
+    .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    /* Blog */
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* FAQ */
+    .faq-question {
+        padding: 16px 20px;
+        font-size: var(--font-size-sm);
+    }
+
+    .faq-item.active .faq-answer {
+        padding: 0 20px 16px;
+    }
+
+    /* Contact */
+    .contact-form-wrapper {
+        padding: 28px 24px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-info-card {
+        padding: 24px;
+    }
+
+    /* Footer */
+    .footer {
+        padding-top: 60px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-bottom: 40px;
+    }
+
+    .footer-bottom {
+        font-size: var(--font-size-xs);
+    }
+
+    /* Back to Top */
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+        font-size: 1rem;
+    }
+}
+
+/* ------------------------------------------------------------
+   Mobile (up to 480px)
+   ------------------------------------------------------------ */
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero {
+        padding: 100px 0 40px;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero-description {
+        font-size: var(--font-size-sm);
+    }
+
+    .hero-buttons {
+        margin-bottom: 32px;
+    }
+
+    .trust-avatars {
+        justify-content: center;
+    }
+
+    .trust-avatar,
+    .trust-avatar-more {
+        width: 36px;
+        height: 36px;
+    }
+
+    .trust-text {
+        font-size: var(--font-size-xs);
+        text-align: center;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .stat-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 14px;
+    }
+
+    .stat-label {
+        margin-top: 0;
+    }
+
+    .doctors-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-image-wrapper {
+        aspect-ratio: 16 / 9;
+    }
+
+    .footer-top {
+        gap: 24px;
+    }
+
+    .footer-social {
+        flex-wrap: wrap;
+    }
+
+    .footer-newsletter-form input {
+        padding: 12px 16px;
+        font-size: var(--font-size-sm);
+    }
+
+    .map-placeholder {
+        height: 160px;
+    }
+
+    .contact-form-wrapper {
+        padding: 20px 16px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px 14px;
+        font-size: var(--font-size-sm);
+    }
+
+    .back-to-top {
+        bottom: 16px;
+        right: 16px;
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+
+    .testimonial-card {
+        padding: 20px;
+    }
+
+    .testimonial-avatar {
+        width: 44px;
+        height: 44px;
+    }
+
+    .testimonial-name {
+        font-size: var(--font-size-sm);
+    }
+
+    .cta-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    .about-play-btn {
+        width: 56px;
+        height: 56px;
+        font-size: 1.2rem;
+    }
+}
+
+/* ------------------------------------------------------------
+   Very Small Screens (up to 360px)
+   ------------------------------------------------------------ */
+@media screen and (max-width: 360px) {
+    .hero-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .hero-badge {
+        font-size: 0.65rem;
+        padding: 6px 14px;
+    }
+
+    .btn {
+        padding: 14px 24px;
+        font-size: var(--font-size-sm);
+    }
+
+    .nav-logo .logo-text {
+        font-size: var(--font-size-lg);
+    }
+
+    .nav-logo .logo-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ------------------------------------------------------------
+   Tablet Landscape (768px - 1024px)
+   ------------------------------------------------------------ */
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+    .hero-wrapper {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        text-align: left;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: flex-start;
+    }
+
+    .hero-trust {
+        justify-content: flex-start;
+    }
+
+    .hero-floating-card {
+        left: -10px;
+        transform: none;
+    }
+}
+
+/* ------------------------------------------------------------
+   Print Styles
+   ------------------------------------------------------------ */
+@media print {
+    .header,
+    .back-to-top,
+    .footer-newsletter-form,
+    .cta-banner {
+        display: none;
+    }
+
+    .section {
+        padding: 40px 0;
+        page-break-inside: avoid;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-image-wrapper {
+        animation: none;
+    }
+
+    .doctor-card,
+    .service-card,
+    .feature-card {
+        break-inside: avoid;
+    }
+}

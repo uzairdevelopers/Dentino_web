@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dentino Dental Services - Comprehensive care from preventive checkups to cosmetic dentistry, orthodontics, implants, and more.">
+    <meta name="keywords" content="dental services, cosmetic dentistry, orthodontics, dental implants, teeth whitening, preventive care">
+    <meta name="author" content="Dentino">
+    <meta property="og:title" content="Our Services — Dentino">
+    <meta property="og:description" content="Comprehensive dental care for every smile. Explore our full range of services.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-image.svg">
+    <title>Our Services — Dentino</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/tooth-favicon.svg">
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- SCROLL PROGRESS BAR                                         -->
+    <!-- ============================================================ -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- BACK TO TOP BUTTON                                            -->
+    <!-- ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================ -->
+    <!-- HEADER / NAVIGATION                                          -->
+    <!-- ============================================================ -->
+    <header class="header" id="header">
+        <div class="nav-inner">
+            <nav class="navbar">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <span class="logo-text">Dentino</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="services.html" class="nav-link active">Services <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="technology.html" class="nav-link">Technology</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="patients.html" class="nav-link">Patients <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="nav-sign-in">Sign In</button>
+                    <a href="javascript:void(0)" class="nav-cta" data-modal="appointment">Book Appointment</a>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- SERVICES HERO                                                -->
+    <!-- ============================================================ -->
+    <section class="hero" id="services-hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content fade-in-left">
+                    <span class="hero-badge">Our Services</span>
+                    <h1 class="hero-title">
+                        Comprehensive Dental Care <span class="text-blue">for Every Smile</span>
+                    </h1>
+                    <p class="hero-description">
+                        From routine preventive care to advanced restorative procedures, we offer 
+                        a full spectrum of dental services tailored to your unique needs. 
+                        Every treatment is delivered with precision, comfort, and compassion.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#services-list" class="btn btn-primary hero-btn-primary">
+                            Explore Services <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary hero-btn-secondary">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-right">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/images/services-hero.svg" alt="Dentino dental services" class="hero-image" loading="eager">
+                        <div class="hero-floating-card">
+                            <div class="floating-card-content">
+                                <p class="floating-card-title">Your Smile, Our Expertise</p>
+                                <div class="floating-card-items">
+                                    <span><i class="fas fa-tooth"></i> 10+ Specialized Services</span>
+                                    <span><i class="fas fa-user-md"></i> Expert Team</span>
+                                    <span><i class="fas fa-smile"></i> Guaranteed Comfort</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ALL SERVICES GRID                                           -->
+    <!-- ============================================================ -->
+    <section class="services section" id="services-list">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Everything You Need for a <span class="text-blue">Healthy Smile</span></h2>
+                <p class="section-subtitle">
+                    We offer a complete range of dental services under one roof — so you and your family 
+                    never need to go anywhere else.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in-up" id="preventive" style="transition-delay: 0.1s;">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title">Preventive Care</h3>
+                    <p class="service-text">Regular checkups, professional cleanings, oral exams, and digital X-rays to keep your smile healthy and catch issues early. Includes oral cancer screenings.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Book a Checkup <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" id="cosmetic" style="transition-delay: 0.2s;">
+                    <div class="service-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3 class="service-title">Cosmetic Dentistry</h3>
+                    <p class="service-text">Transform your smile with premium veneers, tooth-colored bonding, gum contouring, and smile makeovers. Custom-designed for a natural, stunning look.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Transform Your Smile <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" id="restorative" style="transition-delay: 0.3s;">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3 class="service-title">Restorative Dentistry</h3>
+                    <p class="service-text">Crowns, bridges, fillings, inlays, and onlays to restore damaged teeth to full function and strength. We use high-quality materials for natural-looking results.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Restore Your Smile <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" id="orthodontics" style="transition-delay: 0.4s;">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth"></i>
+                    </div>
+                    <h3 class="service-title">Orthodontics</h3>
+                    <p class="service-text">Straighten your teeth with Invisalign clear aligners or traditional braces. Achieve a perfectly aligned smile that boosts your confidence and improves oral health.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Straighten Teeth <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" id="implants" style="transition-delay: 0.5s;">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth-open"></i>
+                    </div>
+                    <h3 class="service-title">Dental Implants</h3>
+                    <p class="service-text">Permanent tooth replacement that looks, feels, and functions like natural teeth. Single implants, implant-supported bridges, and All-on-4 solutions available.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Learn About Implants <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" id="whitening" style="transition-delay: 0.6s;">
+                    <div class="service-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3 class="service-title">Teeth Whitening</h3>
+                    <p class="service-text">Professional in-office whitening that brightens your smile by several shades in just one visit. Also available: custom take-home kits for gradual results.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Brighten Your Smile <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.7s;">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="service-title">Pediatric Dentistry</h3>
+                    <p class="service-text">Gentle, fun, and age-appropriate dental care for children. We create positive experiences that build lifelong healthy habits. Cleanings, sealants, and more.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Care for Kids <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.8s;">
+                    <div class="service-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3 class="service-title">Sedation Dentistry</h3>
+                    <p class="service-text">For anxious patients or complex procedures, we offer multiple sedation options including nitrous oxide, oral sedation, and IV sedation for total comfort.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Relax During Care <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.9s;">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="service-title">Emergency Dentistry</h3>
+                    <p class="service-text">Same-day appointments for dental emergencies including severe pain, broken teeth, knocked-out teeth, abscesses, and other urgent needs. Call us anytime.</p>
+                    <a href="javascript:void(0)" class="service-link" data-modal="appointment">Emergency Care <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TREATMENT PROCESS                                           -->
+    <!-- ============================================================ -->
+    <section class="about section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Your Treatment <span class="text-blue">Journey</span></h2>
+                <p class="section-subtitle">
+                    From your first call to your final follow-up, here's what you can expect.
+                </p>
+            </div>
+            <div class="about-wrapper" style="grid-template-columns: 1fr 1fr; gap: 60px;">
+                <div class="about-visual fade-in-left">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/services-process.svg" alt="Treatment process steps" class="about-image" loading="lazy" style="background: var(--light-blue); padding: 20px;">
+                    </div>
+                </div>
+                <div class="about-content fade-in-right" style="max-width: 100%;">
+                    <div style="margin-bottom: 24px;">
+                        <h3 style="color: var(--primary-blue); font-size: var(--font-size-2xl); font-weight: 700; margin-bottom: 8px;">1. Consultation</h3>
+                        <p style="color: var(--dark-600); line-height: 1.7;">We listen to your concerns, perform a comprehensive exam, and discuss your goals. Digital X-rays and 3D imaging give us a complete picture of your oral health.</p>
+                    </div>
+                    <div style="margin-bottom: 24px;">
+                        <h3 style="color: var(--primary-blue); font-size: var(--font-size-2xl); font-weight: 700; margin-bottom: 8px;">2. Personalized Plan</h3>
+                        <p style="color: var(--dark-600); line-height: 1.7;">We create a custom treatment plan tailored to your needs, budget, and timeline. We explain every option and answer all your questions.</p>
+                    </div>
+                    <div style="margin-bottom: 24px;">
+                        <h3 style="color: var(--primary-blue); font-size: var(--font-size-2xl); font-weight: 700; margin-bottom: 8px;">3. Gentle Treatment</h3>
+                        <p style="color: var(--dark-600); line-height: 1.7;">Your comfort is our priority. Using modern techniques and sedation options, we perform your treatment with precision and care.</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--primary-blue); font-size: var(--font-size-2xl); font-weight: 700; margin-bottom: 8px;">4. Follow-Up Care</h3>
+                        <p style="color: var(--dark-600); line-height: 1.7;">We provide detailed aftercare instructions and schedule follow-ups to ensure optimal healing and long-lasting results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- INSURANCE & PRICING                                         -->
+    <!-- ============================================================ -->
+    <section class="why-choose section">
+        <div class="container">
+            <div class="why-wrapper">
+                <div class="why-content fade-in-left">
+                    <h2 class="section-title text-left">Insurance & <span class="text-blue">Pricing</span></h2>
+                    <p class="why-text">
+                        We believe in transparent pricing and making high-quality dental care accessible. 
+                        Our team will help you maximize your insurance benefits and explore flexible payment options.
+                    </p>
+                    <ul class="why-list">
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>Major Insurance Accepted</h4>
+                                <p>We work with most PPO insurance plans. Our team handles the paperwork for you.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>Flexible Payment Plans</h4>
+                                <p>Interest-free financing options through CareCredit and in-house plans.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>Transparent Estimates</h4>
+                                <p>You'll receive a clear, itemized estimate before any treatment begins.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <span class="why-check"><i class="fas fa-check"></i></span>
+                            <div>
+                                <h4>New Patient Specials</h4>
+                                <p>Ask about our complimentary exam and X-ray offers for first-time visitors.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="why-visual fade-in-right">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/why-choose.svg" alt="Insurance and pricing" class="why-image" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- FAQ SECTION                                                  -->
+    <!-- ============================================================ -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Service <span class="text-blue">FAQs</span></h2>
+                <p class="section-subtitle">
+                    Common questions about our dental services. If you don't see your question here, 
+                    feel free to <a href="contact.html" style="color: var(--primary-blue);">contact us</a>.
+                </p>
+            </div>
+            <div class="faq-container fade-in-up">
+                <div class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">
+                        <span>How often should I get a dental checkup?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer" style="max-height: 200px;">
+                        <p>We recommend visiting every six months for a routine checkup and professional cleaning. Regular visits help prevent cavities, gum disease, and catch issues early when they're easier (and more affordable) to treat.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Does teeth whitening damage enamel?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Our professional-grade whitening treatments are safe for enamel. We use proven formulas with desensitizing agents to minimize sensitivity. Your dentist will ensure your teeth and gums are healthy before recommending whitening.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How long do dental implants last?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>With proper care, dental implants can last a lifetime. The implant itself is made of titanium, which fuses with your jawbone permanently. The crown on top typically lasts 10-15 years before可能需要 replacement. Good oral hygiene and regular checkups maximize longevity.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Are Invisalign aligners painful?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most patients experience mild pressure or discomfort for the first 1-2 days after switching to a new set of aligners. This is a sign that treatment is working! The discomfort is temporary and much less than traditional braces.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What's the difference between a crown and a filling?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A filling is used for small to moderate cavities — it fills the decayed portion of a tooth. A crown (cap) covers the entire tooth and is used when a tooth is severely damaged, has a large filling, or needs protection after a root canal.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do you offer emergency appointments?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We reserve same-day appointments for dental emergencies. Call us at (555) 123-4567 — if you call before noon, we'll typically see you the same day. For after-hours emergencies, our voicemail provides the on-call dentist's contact.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CTA BANNER                                                   -->
+    <!-- ============================================================ -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content fade-in-scale">
+                <div class="cta-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <h2 class="cta-title">Ready to Transform Your Smile?</h2>
+                <p class="cta-text">
+                    Take the first step toward a healthier, more confident smile. Schedule your appointment today.
+                </p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-accent">Book Appointment <i class="fas fa-arrow-right"></i></a>
+                    <span class="cta-phone">
+                        <i class="fas fa-phone-alt"></i> (555) 123-4567
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- APPOINTMENT MODAL                                           -->
+    <!-- ============================================================ -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <h2 class="modal-title">Book Your <span class="text-blue">Appointment</span></h2>
+                <p class="modal-subtitle">Fill in your details and we'll confirm your visit within 2 hours.</p>
+            </div>
+            <form class="modal-form" id="appointmentForm" novalidate>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="apptName" name="name" placeholder="John Doe" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptEmail">Email <span class="required">*</span></label>
+                        <input type="email" id="apptEmail" name="email" placeholder="john@email.com" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptPhone">Phone <span class="required">*</span></label>
+                        <input type="tel" id="apptPhone" name="phone" placeholder="(555) 000-0000" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptService">Service <span class="required">*</span></label>
+                        <select id="apptService" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="preventive">Preventive Care</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="restorative">Restorative Dentistry</option>
+                            <option value="orthodontics">Orthodontics</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="whitening">Teeth Whitening</option>
+                            <option value="checkup">General Checkup</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptDate">Preferred Date <span class="required">*</span></label>
+                        <input type="date" id="apptDate" name="date" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptTime">Preferred Time</label>
+                        <select id="apptTime" name="time">
+                            <option value="">Select time</option>
+                            <option value="morning">Morning (8:00 – 12:00)</option>
+                            <option value="afternoon">Afternoon (12:00 – 16:00)</option>
+                            <option value="evening">Evening (16:00 – 18:00)</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="apptDoctor">Preferred Doctor</label>
+                    <select id="apptDoctor" name="doctor">
+                        <option value="">No preference</option>
+                        <option value="martinez">Dr. Sarah Martinez</option>
+                        <option value="thompson">Dr. James Thompson</option>
+                        <option value="park">Dr. Lisa Park</option>
+                        <option value="rivera">Dr. Michael Rivera</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="apptMessage">Additional Notes</label>
+                    <textarea id="apptMessage" name="message" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+                    <span class="error-message"></span>
+                </div>
+                <button type="submit" class="btn btn-primary modal-submit">
+                    <i class="fas fa-calendar-check"></i> Confirm Appointment
+                </button>
+            </form>
+            <div class="modal-footer-text">
+                <i class="fas fa-lock"></i> Your information is secure and will not be shared.
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                       -->
+    <!-- ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top fade-in-up">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <span class="logo-text">Dentino</span>
+                    </a>
+                    <p class="footer-about">
+                        Dentino is a modern dental clinic dedicated to providing advanced, compassionate care
+                        in a comfortable environment. Your smile is our masterpiece.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html#doctors">Our Team</a></li>
+                        <li><a href="patients.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Preventive Care</a></li>
+                        <li><a href="services.html">Cosmetic Dentistry</a></li>
+                        <li><a href="services.html">Restorative Dentistry</a></li>
+                        <li><a href="services.html">Orthodontics</a></li>
+                        <li><a href="services.html">Dental Implants</a></li>
+                        <li><a href="services.html">Teeth Whitening</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-col-newsletter">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-newsletter-text">Subscribe for dental tips, offers, and updates.</p>
+                    <form class="footer-newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in-up">
+                <p>&copy; 2026 <strong>Dentino</strong>. All rights reserved. | Designed with <i class="fas fa-heart"></i> for healthy smiles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT                                                   -->
+    <!-- ============================================================ -->
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/animation.js"></script>
+
+</body>
+</html>

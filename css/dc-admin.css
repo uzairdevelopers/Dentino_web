@@ -1,0 +1,1046 @@
+:root {
+    --dc-bg: #f0f4f8;
+    --dc-card: #ffffff;
+    --dc-text: #1e293b;
+    --dc-text-muted: #64748b;
+    --dc-border: #e2e8f0;
+    --dc-primary: #2563EB;
+    --dc-primary-dark: #1D4ED8;
+    --dc-primary-light: #EFF6FF;
+    --dc-primary-glow: rgba(37, 99, 235, 0.15);
+    --dc-success: #10b981;
+    --dc-danger: #ef4444;
+    --dc-radius: 16px;
+    --dc-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+    --dc-shadow-lg: 0 25px 80px rgba(0,0,0,0.12);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body.dc-body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--dc-bg);
+    color: var(--dc-text);
+    min-height: 100vh;
+    display: flex;
+}
+
+/* ── Split Layout ── */
+.dc-wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.dc-brand {
+    flex: 1;
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 50%, #1D4ED8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 60px;
+}
+
+.dc-brand-content {
+    position: relative;
+    z-index: 2;
+    max-width: 480px;
+    text-align: center;
+}
+
+.dc-brand-logo {
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, #2563EB, #3B82F6);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 32px;
+    font-size: 2rem;
+    color: #fff;
+    box-shadow: 0 8px 32px rgba(37, 99, 235, 0.3);
+    animation: dcLogoEntrance 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.dc-brand-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    animation: dcFadeSlideUp 0.8s ease 0.2s both;
+}
+
+.dc-brand-desc {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7;
+    margin-bottom: 40px;
+    animation: dcFadeSlideUp 0.8s ease 0.35s both;
+}
+
+.dc-brand-stats {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    animation: dcFadeSlideUp 0.8s ease 0.5s both;
+}
+
+.dc-brand-stat {
+    text-align: center;
+}
+
+.dc-brand-stat-number {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #fff;
+    display: block;
+    line-height: 1.2;
+}
+
+.dc-brand-stat-label {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px;
+}
+
+/* ── Floating Shapes ── */
+.dc-shapes {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.dc-shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.07;
+}
+
+.dc-shape-1 {
+    width: 500px; height: 500px;
+    background: #3B82F6;
+    top: -150px; right: -100px;
+    animation: dcFloatSlow 12s ease-in-out infinite;
+}
+
+.dc-shape-2 {
+    width: 350px; height: 350px;
+    background: #2563EB;
+    bottom: -80px; left: -80px;
+    animation: dcFloatSlow 15s ease-in-out infinite reverse;
+}
+
+.dc-shape-3 {
+    width: 200px; height: 200px;
+    background: #60A5FA;
+    top: 40%; left: 10%;
+    animation: dcFloatSlow 10s ease-in-out infinite 2s;
+}
+
+.dc-shape-4 {
+    width: 120px; height: 120px;
+    background: #93C5FD;
+    bottom: 30%; right: 15%;
+    animation: dcFloatSlow 8s ease-in-out infinite 1s;
+}
+
+.dc-grid-overlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: 1;
+}
+
+/* ── Form Side ── */
+.dc-form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background: var(--dc-bg);
+    position: relative;
+}
+
+.dc-form-container {
+    width: 100%;
+    max-width: 420px;
+    animation: dcFadeSlideUp 0.8s ease 0.6s both;
+}
+
+.dc-form-header {
+    margin-bottom: 32px;
+}
+
+.dc-form-header h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--dc-text);
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.dc-form-header p {
+    color: var(--dc-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* ── Tab Toggle ── */
+.dc-tabs {
+    display: flex;
+    background: #f1f5f9;
+    border-radius: 12px;
+    padding: 4px;
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.dc-tab {
+    flex: 1;
+    padding: 10px 16px;
+    border: none;
+    background: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dc-text-muted);
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    position: relative;
+    z-index: 1;
+}
+
+.dc-tab.active {
+    background: var(--dc-card);
+    color: var(--dc-primary);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.dc-tab:hover:not(.active) {
+    color: var(--dc-text);
+}
+
+/* ── Forms ── */
+.dc-form {
+    display: none;
+}
+
+.dc-form.active {
+    display: block;
+    animation: dcFormFadeIn 0.4s ease;
+}
+
+.dc-form-group {
+    margin-bottom: 20px;
+}
+
+.dc-form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--dc-text);
+}
+
+.dc-input-wrapper {
+    position: relative;
+}
+
+.dc-input-wrapper i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--dc-text-muted);
+    font-size: 0.9rem;
+    pointer-events: none;
+    transition: color 0.3s;
+}
+
+.dc-input-wrapper .dc-toggle-pw {
+    left: auto;
+    right: 14px;
+    cursor: pointer;
+    pointer-events: all;
+}
+
+.dc-input-wrapper .dc-toggle-pw:hover {
+    color: var(--dc-primary);
+}
+
+.dc-input-wrapper input {
+    width: 100%;
+    padding: 12px 14px 12px 42px;
+    border: 1.5px solid var(--dc-border);
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.3s;
+    background: var(--dc-card);
+    color: var(--dc-text);
+}
+
+.dc-input-wrapper input:focus {
+    border-color: var(--dc-primary);
+    box-shadow: 0 0 0 4px var(--dc-primary-glow);
+}
+
+.dc-input-wrapper input:focus + i,
+.dc-input-wrapper input:focus ~ i {
+    color: var(--dc-primary);
+}
+
+.dc-input-wrapper.error input {
+    border-color: var(--dc-danger);
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12);
+}
+
+.dc-input-wrapper.error i {
+    color: var(--dc-danger);
+}
+
+.dc-field-error {
+    font-size: 0.75rem;
+    color: var(--dc-danger);
+    margin-top: 6px;
+    display: none;
+}
+
+.dc-field-error.show {
+    display: block;
+    animation: dcShake 0.3s ease;
+}
+
+.dc-form-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.dc-remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: var(--dc-text-muted);
+    user-select: none;
+}
+
+.dc-remember input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--dc-primary);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.dc-forgot {
+    font-size: 0.85rem;
+    color: var(--dc-primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.dc-forgot:hover {
+    color: var(--dc-primary-dark);
+    text-decoration: underline;
+}
+
+.dc-btn {
+    width: 100%;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.dc-btn-primary {
+    background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
+}
+
+.dc-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(37, 99, 235, 0.4);
+}
+
+.dc-btn-primary:active {
+    transform: translateY(0);
+}
+
+.dc-btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.dc-btn-loader {
+    display: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: dcSpin 0.6s linear infinite;
+}
+
+.dc-btn.loading .dc-btn-text { visibility: hidden; }
+.dc-btn.loading .dc-btn-loader { display: inline-block; }
+
+.dc-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 24px 0;
+    color: var(--dc-text-muted);
+    font-size: 0.8rem;
+}
+
+.dc-divider::before,
+.dc-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--dc-border);
+}
+
+.dc-social {
+    display: flex;
+    gap: 12px;
+}
+
+.dc-social-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    border: 1.5px solid var(--dc-border);
+    border-radius: 12px;
+    background: var(--dc-card);
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--dc-text);
+    font-family: inherit;
+    transition: all 0.25s;
+}
+
+.dc-social-btn:hover {
+    border-color: var(--dc-primary);
+    background: var(--dc-primary-light);
+    color: var(--dc-primary);
+    transform: translateY(-1px);
+}
+
+.dc-social-btn i {
+    font-size: 1.1rem;
+}
+
+.dc-form-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.85rem;
+    color: var(--dc-text-muted);
+}
+
+.dc-form-footer a {
+    color: var(--dc-primary);
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.dc-form-footer a:hover {
+    color: var(--dc-primary-dark);
+    text-decoration: underline;
+}
+
+/* ── Toast ── */
+.dc-toast {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    background: var(--dc-text);
+    color: #fff;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    z-index: 300;
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dc-toast.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.dc-toast.success { border-left: 4px solid var(--dc-success); }
+.dc-toast.error { border-left: 4px solid var(--dc-danger); }
+.dc-toast i { font-size: 1rem; }
+
+/* ── Success Check Animation ── */
+.dc-success-state {
+    display: none;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.dc-success-state.show {
+    display: block;
+    animation: dcFormFadeIn 0.5s ease;
+}
+
+.dc-success-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #ecfdf5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-size: 2rem;
+    color: var(--dc-success);
+    animation: dcSuccessPop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.dc-success-state h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dc-success-state p {
+    color: var(--dc-text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+/* ── Keyframes ── */
+@keyframes dcLogoEntrance {
+    from { opacity: 0; transform: scale(0.5) rotate(-10deg); }
+    to { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+@keyframes dcFadeSlideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes dcFormFadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes dcShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+}
+
+@keyframes dcFloatSlow {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(20px, -20px) scale(1.05); }
+    66% { transform: translate(-10px, 15px) scale(0.95); }
+}
+
+@keyframes dcSpin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes dcSuccessPop {
+    0% { transform: scale(0); }
+    60% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+@keyframes dcPulseRing {
+    0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4); }
+    70% { box-shadow: 0 0 0 20px rgba(37, 99, 235, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+}
+
+/* ── Responsive ── */
+
+/* Tablets & small laptops (1024px and below) */
+@media (max-width: 1024px) {
+    .dc-brand {
+        padding: 48px 36px;
+    }
+
+    .dc-brand-title {
+        font-size: 2rem;
+    }
+
+    .dc-brand-stats {
+        gap: 36px;
+    }
+
+    .dc-form-side {
+        padding: 36px 32px;
+    }
+
+    .dc-shape-1 { width: 400px; height: 400px; }
+    .dc-shape-2 { width: 280px; height: 280px; }
+}
+
+/* Medium devices — switch to stacked layout */
+@media (max-width: 860px) {
+    .dc-wrapper {
+        flex-direction: column;
+    }
+
+    .dc-brand {
+        padding: 40px 32px;
+        min-height: auto;
+    }
+
+    .dc-brand-content {
+        max-width: 100%;
+    }
+
+    .dc-brand-title {
+        font-size: 1.75rem;
+    }
+
+    .dc-brand-logo {
+        width: 60px;
+        height: 60px;
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .dc-brand-desc {
+        margin-bottom: 30px;
+    }
+
+    .dc-brand-stats {
+        gap: 40px;
+    }
+
+    .dc-form-side {
+        padding: 32px 28px;
+    }
+
+    .dc-form-container {
+        max-width: 100%;
+    }
+
+    .dc-form-options {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .dc-shape-1 { width: 300px; height: 300px; }
+    .dc-shape-2 { width: 200px; height: 200px; }
+    .dc-shape-3 { width: 140px; height: 140px; }
+    .dc-shape-4 { width: 80px; height: 80px; }
+}
+
+/* Landscape phones & small tablets */
+@media (max-width: 600px) {
+    .dc-brand {
+        padding: 32px 24px;
+    }
+
+    .dc-brand-title {
+        font-size: 1.45rem;
+    }
+
+    .dc-brand-logo {
+        width: 52px;
+        height: 52px;
+        font-size: 1.35rem;
+        margin-bottom: 16px;
+    }
+
+    .dc-brand-desc {
+        font-size: 0.88rem;
+        margin-bottom: 24px;
+    }
+
+    .dc-brand-stats {
+        gap: 28px;
+    }
+
+    .dc-brand-stat-number {
+        font-size: 1.35rem;
+    }
+
+    .dc-form-side {
+        padding: 24px 20px;
+    }
+
+    .dc-form-header {
+        margin-bottom: 24px;
+    }
+
+    .dc-form-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .dc-form-header p {
+        font-size: 0.85rem;
+    }
+
+    .dc-tabs {
+        margin-bottom: 24px;
+    }
+
+    .dc-form-group {
+        margin-bottom: 16px;
+    }
+
+    .dc-form-options {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dc-toast {
+        top: 16px;
+        right: 16px;
+        left: 16px;
+        max-width: none;
+    }
+
+    .dc-shape-1 { width: 220px; height: 220px; }
+    .dc-shape-2 { width: 150px; height: 150px; }
+    .dc-shape-3 { width: 100px; height: 100px; }
+}
+
+/* Portrait phones */
+@media (max-width: 480px) {
+    .dc-brand {
+        padding: 28px 20px;
+    }
+
+    .dc-brand-title {
+        font-size: 1.3rem;
+    }
+
+    .dc-brand-logo {
+        width: 48px;
+        height: 48px;
+        font-size: 1.2rem;
+        margin-bottom: 14px;
+    }
+
+    .dc-brand-desc {
+        font-size: 0.82rem;
+        margin-bottom: 20px;
+        line-height: 1.5;
+    }
+
+    .dc-brand-stats {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .dc-brand-stat-number {
+        font-size: 1.2rem;
+    }
+
+    .dc-brand-stat-label {
+        font-size: 0.7rem;
+    }
+
+    .dc-form-side {
+        padding: 20px 16px;
+    }
+
+    .dc-form-header h1 {
+        font-size: 1.25rem;
+    }
+
+    .dc-form-header p {
+        font-size: 0.8rem;
+    }
+
+    .dc-tabs {
+        margin-bottom: 18px;
+    }
+
+    .dc-tab {
+        font-size: 0.8rem;
+        padding: 8px 12px;
+    }
+
+    .dc-form-group label {
+        font-size: 0.8rem;
+        margin-bottom: 6px;
+    }
+
+    .dc-input-wrapper input {
+        padding: 10px 12px 10px 36px;
+        font-size: 0.85rem;
+    }
+
+    .dc-input-wrapper i {
+        font-size: 0.8rem;
+        left: 12px;
+    }
+
+    .dc-btn {
+        padding: 12px 20px;
+        font-size: 0.88rem;
+    }
+
+    .dc-divider {
+        margin: 18px 0;
+        font-size: 0.75rem;
+    }
+
+    .dc-social {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .dc-social-btn {
+        padding: 10px;
+        font-size: 0.82rem;
+    }
+
+    .dc-form-footer {
+        font-size: 0.8rem;
+        margin-top: 18px;
+    }
+
+    .dc-success-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.5rem;
+    }
+
+    .dc-success-state h2 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+    .dc-brand {
+        padding: 22px 16px;
+    }
+
+    .dc-brand-title {
+        font-size: 1.15rem;
+    }
+
+    .dc-brand-logo {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        margin-bottom: 12px;
+        border-radius: 14px;
+    }
+
+    .dc-brand-desc {
+        font-size: 0.78rem;
+        margin-bottom: 16px;
+    }
+
+    .dc-brand-stats {
+        gap: 14px;
+    }
+
+    .dc-brand-stat-number {
+        font-size: 1rem;
+    }
+
+    .dc-form-side {
+        padding: 16px 12px;
+    }
+
+    .dc-form-header h1 {
+        font-size: 1.1rem;
+    }
+
+    .dc-tab {
+        font-size: 0.75rem;
+        padding: 6px 10px;
+    }
+
+    .dc-input-wrapper input {
+        padding: 8px 10px 8px 32px;
+        font-size: 0.8rem;
+        border-radius: 10px;
+    }
+
+    .dc-btn {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Landscape orientation on phones */
+@media (max-height: 500px) and (orientation: landscape) {
+    .dc-wrapper {
+        flex-direction: row;
+    }
+
+    .dc-brand {
+        flex: 0 0 40%;
+        padding: 24px;
+        min-height: 100vh;
+    }
+
+    .dc-brand-logo {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        margin-bottom: 12px;
+    }
+
+    .dc-brand-title {
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+
+    .dc-brand-desc {
+        display: none;
+    }
+
+    .dc-brand-stats {
+        gap: 16px;
+    }
+
+    .dc-brand-stat-number {
+        font-size: 1rem;
+    }
+
+    .dc-brand-stat-label {
+        font-size: 0.65rem;
+    }
+
+    .dc-form-side {
+        flex: 1;
+        padding: 20px 24px;
+        align-items: flex-start;
+        overflow-y: auto;
+    }
+
+    .dc-form-container {
+        padding: 12px 0;
+    }
+
+    .dc-form-header {
+        margin-bottom: 16px;
+    }
+
+    .dc-form-header h1 {
+        font-size: 1.2rem;
+        margin-bottom: 4px;
+    }
+
+    .dc-form-header p {
+        font-size: 0.78rem;
+    }
+
+    .dc-tabs {
+        margin-bottom: 16px;
+    }
+
+    .dc-tab {
+        padding: 6px 12px;
+        font-size: 0.78rem;
+    }
+
+    .dc-form-group {
+        margin-bottom: 12px;
+    }
+
+    .dc-form-group label {
+        font-size: 0.78rem;
+        margin-bottom: 4px;
+    }
+
+    .dc-input-wrapper input {
+        padding: 8px 10px 8px 32px;
+        font-size: 0.8rem;
+    }
+
+    .dc-btn {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+
+    .dc-divider {
+        margin: 14px 0;
+    }
+
+    .dc-social {
+        gap: 8px;
+    }
+
+    .dc-social-btn {
+        padding: 8px;
+        font-size: 0.78rem;
+    }
+
+    .dc-form-footer {
+        margin-top: 14px;
+        font-size: 0.78rem;
+    }
+
+    .dc-shape-1 { width: 120px; height: 120px; }
+    .dc-shape-2 { width: 80px; height: 80px; }
+    .dc-shape-3 { display: none; }
+    .dc-shape-4 { display: none; }
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+    .dc-brand-logo,
+    .dc-brand-title,
+    .dc-brand-desc,
+    .dc-brand-stats,
+    .dc-form-container {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    .dc-shape {
+        animation: none;
+    }
+
+    .dc-form.active {
+        animation: none;
+    }
+}

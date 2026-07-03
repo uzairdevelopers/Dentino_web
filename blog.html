@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dentino Dental Blog - Tips, guides, and news from our dental experts for a healthy, beautiful smile.">
+    <meta name="keywords" content="dental blog, oral health tips, dental care guide, dentistry news">
+    <meta name="author" content="Dentino">
+    <meta property="og:title" content="Dental Blog & Insights — Dentino">
+    <meta property="og:description" content="Expert tips, guides, and news for maintaining a healthy, beautiful smile.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-image.svg">
+    <title>Blog & Insights — Dentino</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/tooth-favicon.svg">
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- SCROLL PROGRESS BAR                                         -->
+    <!-- ============================================================ -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- BACK TO TOP BUTTON                                            -->
+    <!-- ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================ -->
+    <!-- HEADER / NAVIGATION                                          -->
+    <!-- ============================================================ -->
+    <header class="header" id="header">
+        <div class="nav-inner">
+            <nav class="navbar">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <span class="logo-text">Dentino</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="technology.html" class="nav-link">Technology</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="patients.html" class="nav-link">Patients <i class="fas fa-chevron-down chevron"></i></a>
+                    </li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="nav-sign-in">Sign In</button>
+                    <a href="javascript:void(0)" class="nav-cta" data-modal="appointment">Book Appointment</a>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- BLOG HERO                                                    -->
+    <!-- ============================================================ -->
+    <section class="hero" id="blog-hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content fade-in-left">
+                    <span class="hero-badge">Our Blog</span>
+                    <h1 class="hero-title">
+                        Latest <span class="text-blue">Insights</span> &amp; Tips
+                    </h1>
+                    <p class="hero-description">
+                        Expert advice, practical tips, and the latest in dental health from the Dentino team. 
+                        Stay informed and keep your smile healthy between visits.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#blog-posts" class="btn btn-primary hero-btn-primary">
+                            Read Articles <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-right">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/images/blog-hero.svg" alt="Dentino dental blog" class="hero-image" loading="eager">
+                        <div class="hero-floating-card">
+                            <div class="floating-card-content">
+                                <p class="floating-card-title">New Articles Weekly</p>
+                                <div class="floating-card-items">
+                                    <span><i class="fas fa-newspaper"></i> Expert-Written Content</span>
+                                    <span><i class="fas fa-tooth"></i> Dental Health Tips</span>
+                                    <span><i class="fas fa-video"></i> Video Guides</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- BLOG GRID                                                    -->
+    <!-- ============================================================ -->
+    <section class="blog section" id="blog-posts">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">All <span class="text-blue">Articles</span></h2>
+                <p class="section-subtitle">
+                    Browse our collection of expert-written articles on oral health, cosmetic dentistry, 
+                    orthodontics, and more.
+                </p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="blog-image-wrapper">
+                        <img src="assets/images/blog-1.svg" alt="Tips for maintaining oral health" class="blog-image" loading="lazy">
+                        <span class="blog-category">Oral Health</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> June 15, 2026</span>
+                            <span><i class="far fa-user"></i> Dr. Martinez</span>
+                        </div>
+                        <h3 class="blog-title">10 Essential Tips for Maintaining Optimal Oral Health at Home</h3>
+                        <p class="blog-excerpt">Simple daily habits that can make a big difference in your dental health between visits.</p>
+                        <a href="blog-post-1.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="blog-image-wrapper">
+                        <img src="assets/images/blog-2.svg" alt="Invisalign vs Traditional Braces" class="blog-image" loading="lazy">
+                        <span class="blog-category">Orthodontics</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> May 28, 2026</span>
+                            <span><i class="far fa-user"></i> Dr. Thompson</span>
+                        </div>
+                        <h3 class="blog-title">Invisalign vs. Traditional Braces: Which Is Right for You?</h3>
+                        <p class="blog-excerpt">A comprehensive comparison to help you choose the best orthodontic treatment.</p>
+                        <a href="blog-post-2.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="blog-image-wrapper">
+                        <img src="assets/images/blog-3.svg" alt="Benefits of dental implants" class="blog-image" loading="lazy">
+                        <span class="blog-category">Restorative</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> May 10, 2026</span>
+                            <span><i class="far fa-user"></i> Dr. Park</span>
+                        </div>
+                        <h3 class="blog-title">Dental Implants: The Permanent Solution for Missing Teeth</h3>
+                        <p class="blog-excerpt">Everything you need to know about the implant process, recovery, and long-term benefits.</p>
+                        <a href="blog-post-3.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="blog-image-wrapper">
+                        <img src="assets/images/blog-1.svg" alt="Teeth whitening guide" class="blog-image" loading="lazy">
+                        <span class="blog-category">Cosmetic</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> April 22, 2026</span>
+                            <span><i class="far fa-user"></i> Dr. Martinez</span>
+                        </div>
+                        <h3 class="blog-title">Professional Teeth Whitening: What to Expect and How to Prepare</h3>
+                        <p class="blog-excerpt">Your complete guide to in-office whitening treatments and how to maintain results.</p>
+                        <a href="blog-post-4.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="transition-delay: 0.5s;">
+                    <div class="blog-image-wrapper">
+                        <img src="assets/images/blog-2.svg" alt="Pediatric dental care" class="blog-image" loading="lazy">
+                        <span class="blog-category">Pediatric</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> April 8, 2026</span>
+                            <span><i class="far fa-user"></i> Dr. Rivera</span>
+                        </div>
+                        <h3 class="blog-title">Making Kids' Dental Visits Fun: A Parent's Guide</h3>
+                        <p class="blog-excerpt">Tips for preparing your child for their first dental visit and building positive habits.</p>
+                        <a href="blog-post-5.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="transition-delay: 0.6s;">
+                    <div class="blog-image-wrapper">
+                        <img src="assets/images/blog-3.svg" alt="Gum disease prevention" class="blog-image" loading="lazy">
+                        <span class="blog-category">Oral Health</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> March 15, 2026</span>
+                            <span><i class="far fa-user"></i> Dr. Park</span>
+                        </div>
+                        <h3 class="blog-title">Gum Disease: Signs, Prevention, and Modern Treatment Options</h3>
+                        <p class="blog-excerpt">Learn to recognize the early warning signs of periodontal disease and how we treat it.</p>
+                        <a href="blog-post-6.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <!-- Pagination -->
+            <div class="testimonials-controls fade-in-up" style="margin-top: 48px;">
+                <button class="testimonial-btn" disabled aria-label="Previous page"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-btn" aria-label="Next page"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CTA BANNER                                                   -->
+    <!-- ============================================================ -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content fade-in-scale">
+                <div class="cta-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <h2 class="cta-title">Stay Updated with Our Newsletter</h2>
+                <p class="cta-text">
+                    Get the latest dental tips, clinic news, and special offers delivered to your inbox monthly.
+                </p>
+                <div class="cta-actions">
+                    <form class="footer-newsletter-form" style="max-width: 400px; background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.2);">
+                        <input type="email" placeholder="Enter your email" required style="color: white;">
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- APPOINTMENT MODAL                                           -->
+    <!-- ============================================================ -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <h2 class="modal-title">Book Your <span class="text-blue">Appointment</span></h2>
+                <p class="modal-subtitle">Fill in your details and we'll confirm your visit within 2 hours.</p>
+            </div>
+            <form class="modal-form" id="appointmentForm" novalidate>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="apptName" name="name" placeholder="John Doe" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptEmail">Email <span class="required">*</span></label>
+                        <input type="email" id="apptEmail" name="email" placeholder="john@email.com" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptPhone">Phone <span class="required">*</span></label>
+                        <input type="tel" id="apptPhone" name="phone" placeholder="(555) 000-0000" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptService">Service <span class="required">*</span></label>
+                        <select id="apptService" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="preventive">Preventive Care</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="restorative">Restorative Dentistry</option>
+                            <option value="orthodontics">Orthodontics</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="whitening">Teeth Whitening</option>
+                            <option value="checkup">General Checkup</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-form-row">
+                    <div class="form-group">
+                        <label for="apptDate">Preferred Date <span class="required">*</span></label>
+                        <input type="date" id="apptDate" name="date" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apptTime">Preferred Time</label>
+                        <select id="apptTime" name="time">
+                            <option value="">Select time</option>
+                            <option value="morning">Morning (8:00 – 12:00)</option>
+                            <option value="afternoon">Afternoon (12:00 – 16:00)</option>
+                            <option value="evening">Evening (16:00 – 18:00)</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="apptDoctor">Preferred Doctor</label>
+                    <select id="apptDoctor" name="doctor">
+                        <option value="">No preference</option>
+                        <option value="martinez">Dr. Sarah Martinez</option>
+                        <option value="thompson">Dr. James Thompson</option>
+                        <option value="park">Dr. Lisa Park</option>
+                        <option value="rivera">Dr. Michael Rivera</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="apptMessage">Additional Notes</label>
+                    <textarea id="apptMessage" name="message" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+                    <span class="error-message"></span>
+                </div>
+                <button type="submit" class="btn btn-primary modal-submit">
+                    <i class="fas fa-calendar-check"></i> Confirm Appointment
+                </button>
+            </form>
+            <div class="modal-footer-text">
+                <i class="fas fa-lock"></i> Your information is secure and will not be shared.
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                       -->
+    <!-- ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top fade-in-up">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <span class="logo-text">Dentino</span>
+                    </a>
+                    <p class="footer-about">
+                        Dentino is a modern dental clinic dedicated to providing advanced, compassionate care
+                        in a comfortable environment. Your smile is our masterpiece.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html#doctors">Our Team</a></li>
+                        <li><a href="patients.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Preventive Care</a></li>
+                        <li><a href="services.html">Cosmetic Dentistry</a></li>
+                        <li><a href="services.html">Restorative Dentistry</a></li>
+                        <li><a href="services.html">Orthodontics</a></li>
+                        <li><a href="services.html">Dental Implants</a></li>
+                        <li><a href="services.html">Teeth Whitening</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-col-newsletter">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-newsletter-text">Subscribe for dental tips, offers, and updates.</p>
+                    <form class="footer-newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in-up">
+                <p>&copy; 2026 <strong>Dentino</strong>. All rights reserved. | Designed with <i class="fas fa-heart"></i> for healthy smiles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT                                                   -->
+    <!-- ============================================================ -->
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/animation.js"></script>
+
+</body>
+</html>

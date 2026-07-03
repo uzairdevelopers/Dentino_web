@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <!-- Blog/magazine layout -->
+  <!-- Large article card -->
+  <rect x="120" y="120" width="360" height="250" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.06))"/>
+  <rect x="120" y="120" width="360" height="140" rx="12" fill="#DBEAFE"/>
+  <rect x="120" y="260" width="360" height="0" fill="none"/>
+  <rect x="140" y="280" width="200" height="8" rx="4" fill="#1E293B"/>
+  <rect x="140" y="300" width="300" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="140" y="315" width="240" height="6" rx="3" fill="#CBD5E1"/>
+  <rect x="140" y="335" width="100" height="6" rx="3" fill="#2563EB"/>
+  <!-- Small article cards -->
+  <rect x="520" y="120" width="180" height="160" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <rect x="520" y="120" width="180" height="90" rx="10" fill="#BFDBFE"/>
+  <rect x="535" y="225" width="100" height="6" rx="3" fill="#1E293B"/>
+  <rect x="535" y="240" width="150" height="5" rx="2" fill="#94A3B8"/>
+  <rect x="535" y="252" width="80" height="5" rx="2" fill="#2563EB"/>
+  <rect x="520" y="300" width="180" height="160" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <rect x="520" y="300" width="180" height="90" rx="10" fill="#BFDBFE"/>
+  <rect x="535" y="405" width="100" height="6" rx="3" fill="#1E293B"/>
+  <rect x="535" y="420" width="150" height="5" rx="2" fill="#94A3B8"/>
+  <rect x="535" y="432" width="80" height="5" rx="2" fill="#2563EB"/>
+  <!-- Pen icon -->
+  <g transform="translate(400,530)">
+    <rect x="-4" y="-30" width="8" height="40" rx="2" fill="#2563EB" transform="rotate(-30)"/>
+    <circle cx="-15" cy="-22" r="6" fill="#2563EB"/>
+  </g>
+  <text x="400" y="575" font-family="Arial" font-size="14" fill="#2563EB" text-anchor="middle" opacity="0.5">Dental Insights &amp; Blog</text>
+</svg>

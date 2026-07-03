@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Dentino Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dashboard-body">
+
+<!-- ─── Toast ─── -->
+<div class="db-toast" id="dbToast"></div>
+
+<!-- ─── Sidebar ─── -->
+<aside class="db-sidebar" id="dbSidebar">
+    <div class="db-sidebar-header">
+        <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+        <div>
+            <h2>Dentino</h2>
+            <span>Admin Panel</span>
+        </div>
+    </div>
+    <nav class="db-nav">
+        <div class="db-nav-section">Main</div>
+        <a href="#" class="db-nav-item active" data-page="dashboard"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="#" class="db-nav-item" data-page="appointments"><i class="fas fa-calendar-check"></i> Appointments</a>
+        <a href="#" class="db-nav-item" data-page="patients"><i class="fas fa-users"></i> Patients</a>
+        <a href="#" class="db-nav-item" data-page="earnings"><i class="fas fa-dollar-sign"></i> Earnings</a>
+
+        <div class="db-nav-section">Content</div>
+        <a href="#" class="db-nav-item" data-page="blog"><i class="fas fa-newspaper"></i> Blog Posts</a>
+        <a href="#" class="db-nav-item" data-page="inbox">
+            <i class="fas fa-envelope"></i> Inbox
+            <span class="badge" data-key="inbox">0</span>
+        </a>
+
+        <div class="db-nav-section">System</div>
+        <a href="#" class="db-nav-item" data-page="trash"><i class="fas fa-trash"></i> Trash <span class="badge" id="trashNavBadge">0</span></a>
+        <a href="#" class="db-nav-item" data-page="settings"><i class="fas fa-cog"></i> Settings</a>
+    </nav>
+    <div class="db-sidebar-footer">
+        <div style="width:32px;height:32px;border-radius:50%;background:var(--db-primary);display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.85rem">
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="user-info">
+            <strong>Admin</strong>
+            <span>admin@dentino.com</span>
+        </div>
+    </div>
+</aside>
+
+<!-- ─── Main Content ─── -->
+<main class="db-main">
+
+    <!-- Top Bar -->
+    <div class="db-topbar">
+        <div class="db-topbar-left">
+            <button class="db-hamburger" id="dbHamburger" aria-label="Toggle sidebar">
+                <span></span><span></span><span></span>
+            </button>
+            <h1 id="pageTitle">Dashboard</h1>
+            <p>Welcome back, Admin</p>
+        </div>
+        <div class="db-topbar-right">
+            <div class="search-box">
+                <i class="fas fa-search" style="color:var(--db-text-muted);font-size:0.85rem"></i>
+                <input type="text" placeholder="Search..." id="globalSearch">
+            </div>
+            <button class="icon-btn" id="notificationBtn"><i class="fas fa-bell"></i><span class="dot"></span><span class="notif-count" id="notifCount">0</span></button>
+            <div class="notif-dropdown" id="notifDropdown">
+                <div class="notif-header">
+                    <h3>Notifications</h3>
+                    <button id="markAllRead">Mark all read</button>
+                </div>
+                <div class="notif-list" id="notifList"></div>
+            </div>
+            <a href="index.html" class="icon-btn" title="View Site"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+    </div>
+
+    <!-- ════════════ Dashboard Page ════════════ -->
+    <section class="db-page active" id="page-dashboard">
+        <div class="db-stats">
+            <div class="db-stat-card">
+                <div class="db-stat-icon blue"><i class="fas fa-dollar-sign"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="statEarnings">$0</h3>
+                    <p>Total Earnings</p>
+                    <div class="trend up" id="statEarningsTrend">↑ 12% from last month</div>
+                </div>
+            </div>
+            <div class="db-stat-card">
+                <div class="db-stat-icon green"><i class="fas fa-calendar-check"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="statAppointments">0</h3>
+                    <p>Total Appointments</p>
+                </div>
+            </div>
+            <div class="db-stat-card">
+                <div class="db-stat-icon purple"><i class="fas fa-users"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="statPatients">0</h3>
+                    <p>Total Patients</p>
+                </div>
+            </div>
+            <div class="db-stat-card">
+                <div class="db-stat-icon orange"><i class="fas fa-clock"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="statPending">0</h3>
+                    <p>Pending Appointments</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="db-row">
+            <div class="db-card">
+                <div class="db-card-header">
+                    <h3>Analytics Overview</h3>
+                    <span style="font-size:0.8rem;color:var(--db-text-muted)">Website Traffic & Appointments</span>
+                </div>
+                <div id="analyticsChart"></div>
+            </div>
+            <div class="db-card">
+                <div class="db-card-header">
+                    <h3>Appointment Status</h3>
+                </div>
+                <div class="donut-container" id="apptDonut"></div>
+            </div>
+        </div>
+
+        <div class="db-card">
+            <div class="db-card-header">
+                <h3>Recent Appointments</h3>
+            </div>
+            <div class="db-table-wrap">
+                <table class="db-table">
+                    <thead><tr><th>Patient</th><th>Service</th><th>Date</th><th>Status</th></tr></thead>
+                    <tbody id="recentApptsBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════ Appointments Page ════════════ -->
+    <section class="db-page" id="page-appointments">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:12px">
+            <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+                <input type="text" id="apptSearch" placeholder="Search appointments..." style="padding:8px 14px;border:1px solid var(--db-border);border-radius:10px;font-size:0.85rem;outline:none;font-family:inherit">
+                <select id="apptFilter" style="padding:8px 14px;border:1px solid var(--db-border);border-radius:10px;font-size:0.85rem;outline:none;font-family:inherit">
+                    <option value="all">All Status</option>
+                    <option value="pending">Pending</option>
+                    <option value="approved">Approved</option>
+                    <option value="cancelled">Cancelled</option>
+                </select>
+                <span style="font-size:0.85rem;color:var(--db-text-muted)"><span id="apptCount">0</span> appointments</span>
+            </div>
+            <button class="db-btn db-btn-primary" onclick="openAppointmentModal()"><i class="fas fa-plus"></i> New Appointment</button>
+        </div>
+
+        <div class="db-card">
+            <div class="db-table-wrap">
+                <table class="db-table">
+                    <thead><tr><th>Patient</th><th>Service</th><th>Date</th><th>Time</th><th>Amount</th><th>Status</th><th>Actions</th></tr></thead>
+                    <tbody id="apptTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════ Patients Page ════════════ -->
+    <section class="db-page" id="page-patients">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:12px">
+            <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+                <input type="text" id="patientSearch" placeholder="Search patients..." style="padding:8px 14px;border:1px solid var(--db-border);border-radius:10px;font-size:0.85rem;outline:none;font-family:inherit">
+                <span style="font-size:0.85rem;color:var(--db-text-muted)"><span id="patientCount">0</span> patients</span>
+            </div>
+            <div style="display:flex;gap:8px">
+                <button class="db-btn db-btn-outline" onclick="exportPatients('csv')"><i class="fas fa-file-csv"></i> Export CSV</button>
+                <button class="db-btn db-btn-primary" onclick="exportPatients('xls')"><i class="fas fa-file-excel"></i> Export Excel</button>
+            </div>
+        </div>
+
+        <div class="db-card">
+            <div class="db-table-wrap">
+                <table class="db-table">
+                    <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Age</th><th>Gender</th><th>Condition</th><th>Last Visit</th><th>Visits</th></tr></thead>
+                    <tbody id="patientTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════ Earnings Page ════════════ -->
+    <section class="db-page" id="page-earnings">
+        <div class="db-stats">
+            <div class="db-stat-card">
+                <div class="db-stat-icon blue"><i class="fas fa-dollar-sign"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="totalEarnings">$0</h3>
+                    <p>Total Earnings</p>
+                </div>
+            </div>
+            <div class="db-stat-card">
+                <div class="db-stat-icon orange"><i class="fas fa-hourglass-half"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="pendingEarnings">$0</h3>
+                    <p>Pending Payments</p>
+                </div>
+            </div>
+            <div class="db-stat-card">
+                <div class="db-stat-icon green"><i class="fas fa-calendar-check"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="completedApptsCount">0</h3>
+                    <p>Completed Appointments</p>
+                </div>
+            </div>
+            <div class="db-stat-card">
+                <div class="db-stat-icon purple"><i class="fas fa-chart-line"></i></div>
+                <div class="db-stat-info">
+                    <h3 id="totalApptsCount">0</h3>
+                    <p>Total Appointments</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+            <h3 style="font-size:1rem;font-weight:600">Invoice History</h3>
+            <button class="db-btn db-btn-primary" onclick="openInvoiceModal()"><i class="fas fa-plus"></i> Add Invoice</button>
+        </div>
+
+        <div class="db-card">
+            <div class="db-table-wrap">
+                <table class="db-table">
+                    <thead><tr><th>Invoice #</th><th>Patient</th><th>Amount</th><th>Status</th><th>Method</th><th>Note</th><th>Date</th></tr></thead>
+                    <tbody id="invoiceTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════ Blog Page ════════════ -->
+    <section class="db-page" id="page-blog">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+            <h3 style="font-size:1rem;font-weight:600">All Blog Posts</h3>
+            <button class="db-btn db-btn-primary" onclick="openBlogEditor()"><i class="fas fa-plus"></i> New Post</button>
+        </div>
+
+        <div class="db-card">
+            <div class="db-table-wrap">
+                <table class="db-table">
+                    <thead><tr><th>Title</th><th>Author</th><th>Category</th><th>Status</th><th>Date</th><th>Actions</th></tr></thead>
+                    <tbody id="blogTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════ Inbox Page ════════════ -->
+    <section class="db-page" id="page-inbox">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+            <h3 style="font-size:1rem;font-weight:600">Inbox</h3>
+            <button class="db-btn db-btn-primary" onclick="openComposeModal()"><i class="fas fa-pen"></i> Compose</button>
+        </div>
+
+        <div class="inbox-layout">
+            <div class="inbox-list" id="inboxList"></div>
+            <div class="inbox-detail" id="inboxDetail"></div>
+        </div>
+    </section>
+
+    <!-- ════════════ Trash Page ════════════ -->
+    <section class="db-page" id="page-trash">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+            <div>
+                <h3 style="font-size:1rem;font-weight:600">Trash</h3>
+                <p style="font-size:0.8rem;color:var(--db-text-muted)">Items are automatically deleted after 30 days</p>
+            </div>
+            <button class="db-btn db-btn-danger" onclick="emptyTrash()"><i class="fas fa-trash-alt"></i> Empty Trash</button>
+        </div>
+
+        <div class="db-card">
+            <div class="db-table-wrap">
+                <table class="db-table">
+                    <thead><tr><th>Type</th><th>Name</th><th>Deleted On</th><th>Time Ago</th><th>Expires In</th><th>Actions</th></tr></thead>
+                    <tbody id="trashTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════ Settings Page ════════════ -->
+    <section class="db-page" id="page-settings">
+        <div class="settings-tabs">
+            <button class="settings-tab active" data-tab="general" onclick="switchSettingsTab('general')">General</button>
+            <button class="settings-tab" data-tab="users" onclick="switchSettingsTab('users')">Users & Roles</button>
+            <button class="settings-tab" data-tab="theme" onclick="switchSettingsTab('theme')">Theme</button>
+            <button class="settings-tab" data-tab="security" onclick="switchSettingsTab('security')">Security</button>
+        </div>
+
+        <!-- General -->
+        <div class="settings-tab-content active" id="settings-general">
+            <div class="db-card">
+                <div class="setting-group">
+                    <h4>Clinic Information</h4>
+                    <div class="db-form-group">
+                        <label>Clinic Name</label>
+                        <input type="text" id="setClinicName" value="Dentino Dental Care">
+                    </div>
+                </div>
+                <button class="db-btn db-btn-primary" onclick="saveSettings()"><i class="fas fa-save"></i> Save Settings</button>
+            </div>
+        </div>
+
+        <!-- Users & Roles -->
+        <div class="settings-tab-content" id="settings-users">
+            <div class="settings-grid">
+                <div class="db-card">
+                    <h4 style="margin-bottom:16px">Add New User</h4>
+                    <div class="db-form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="newUserName" placeholder="Enter name">
+                    </div>
+                    <div class="db-form-group">
+                        <label>Email</label>
+                        <input type="email" id="newUserEmail" placeholder="Enter email">
+                    </div>
+                    <div class="db-form-group">
+                        <label>Password</label>
+                        <input type="password" id="newUserPass" placeholder="Enter password">
+                    </div>
+                    <div class="db-form-group">
+                        <label>Role</label>
+                        <select id="newUserRole">
+                            <option value="admin">Admin</option>
+                            <option value="doctor">Doctor</option>
+                            <option value="receptionist">Receptionist</option>
+                            <option value="editor">Editor</option>
+                        </select>
+                    </div>
+                    <button class="db-btn db-btn-primary" onclick="addUser()"><i class="fas fa-user-plus"></i> Add User</button>
+                </div>
+
+                <div class="db-card">
+                    <h4 style="margin-bottom:16px">Current Users</h4>
+                    <div class="db-table-wrap">
+                        <table class="db-table">
+                            <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Actions</th></tr></thead>
+                            <tbody id="usersTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Theme -->
+        <div class="settings-tab-content" id="settings-theme">
+            <div class="db-card">
+                <div class="setting-group">
+                    <h4>Primary Color</h4>
+                    <div class="theme-colors">
+                        <div class="theme-color active" data-color="#1f53dd" style="background:#1f53dd" onclick="setThemeColor('#1f53dd')"></div>
+                        <div class="theme-color" data-color="#059669" style="background:#059669" onclick="setThemeColor('#059669')"></div>
+                        <div class="theme-color" data-color="#8b5cf6" style="background:#8b5cf6" onclick="setThemeColor('#8b5cf6')"></div>
+                        <div class="theme-color" data-color="#dc2626" style="background:#dc2626" onclick="setThemeColor('#dc2626')"></div>
+                        <div class="theme-color" data-color="#0891b2" style="background:#0891b2" onclick="setThemeColor('#0891b2')"></div>
+                        <div class="theme-color" data-color="#d97706" style="background:#d97706" onclick="setThemeColor('#d97706')"></div>
+                    </div>
+                    <div class="db-form-group" style="margin-top:12px">
+                        <label>Custom Hex Color</label>
+                        <input type="text" id="setPrimaryColor" placeholder="#1f53dd" style="max-width:200px">
+                    </div>
+                </div>
+                <button class="db-btn db-btn-primary" onclick="saveSettings()"><i class="fas fa-save"></i> Save Theme</button>
+            </div>
+        </div>
+
+        <!-- Security -->
+        <div class="settings-tab-content" id="settings-security">
+            <div class="db-card">
+                <div class="setting-group">
+                    <h4>Two-Factor Authentication</h4>
+                    <div class="setting-row">
+                        <label>Enable 2FA for admin accounts</label>
+                        <div class="toggle" onclick="setupTwoFA()">
+                            <input type="checkbox" id="setTwoFA" hidden>
+                        </div>
+                    </div>
+                    <div class="twofa-setup">
+                        <div class="qr-placeholder"><i class="fas fa-qrcode" style="font-size:2rem"></i></div>
+                        <div>
+                            <strong>Scan QR Code</strong>
+                            <p style="font-size:0.8rem;color:var(--db-text-muted);margin-top:4px">Use Google Authenticator or Authy to scan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setting-group" style="margin-top:20px">
+                    <h4>Session Settings</h4>
+                    <div class="setting-row">
+                        <label>Auto-logout after inactivity (30 min)</label>
+                        <div class="toggle active"><div style="opacity:0">-</div></div>
+                    </div>
+                    <div class="setting-row">
+                        <label>Require strong passwords</label>
+                        <div class="toggle active"><div style="opacity:0">-</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ════════════════════ MODALS ════════════════════ -->
+
+<!-- Appointment Modal -->
+<div class="db-modal-overlay" id="appointmentModal">
+    <div class="db-modal">
+        <button class="db-modal-close" onclick="closeAppointmentModal()">&times;</button>
+        <h2 id="apptModalTitle">New Appointment</h2>
+        <form onsubmit="event.preventDefault();saveAppointment()">
+            <input type="hidden" id="apptId">
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Patient Name *</label>
+                    <input type="text" id="apptPatient" required>
+                </div>
+                <div class="db-form-group">
+                    <label>Email</label>
+                    <input type="email" id="apptEmail">
+                </div>
+            </div>
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Phone</label>
+                    <input type="text" id="apptPhone">
+                </div>
+                <div class="db-form-group">
+                    <label>Service *</label>
+                    <select id="apptService">
+                        <option value="">Select service</option>
+                        <option>Teeth Cleaning</option>
+                        <option>Teeth Whitening</option>
+                        <option>Root Canal</option>
+                        <option>Dental Implant</option>
+                        <option>Braces Consultation</option>
+                        <option>Emergency Care</option>
+                    </select>
+                </div>
+            </div>
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Date *</label>
+                    <input type="date" id="apptDate" required>
+                </div>
+                <div class="db-form-group">
+                    <label>Time</label>
+                    <input type="time" id="apptTime">
+                </div>
+            </div>
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Amount ($)</label>
+                    <input type="number" id="apptAmount" step="0.01" min="0">
+                </div>
+                <div class="db-form-group">
+                    <label>Status</label>
+                    <select id="apptStatus">
+                        <option value="pending">Pending</option>
+                        <option value="approved">Approved</option>
+                        <option value="cancelled">Cancelled</option>
+                    </select>
+                </div>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:20px">
+                <button type="submit" class="db-btn db-btn-primary">Save Appointment</button>
+                <button type="button" class="db-btn db-btn-outline" onclick="closeAppointmentModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Invoice Modal -->
+<div class="db-modal-overlay" id="invoiceModal">
+    <div class="db-modal">
+        <button class="db-modal-close" onclick="closeInvoiceModal()">&times;</button>
+        <h2>Add Invoice</h2>
+        <form onsubmit="event.preventDefault();saveInvoice()">
+            <div class="db-form-group">
+                <label>Patient Name *</label>
+                <input type="text" id="invPatient" required>
+            </div>
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Amount ($) *</label>
+                    <input type="number" id="invAmount" step="0.01" min="0" required>
+                </div>
+                <div class="db-form-group">
+                    <label>Payment Status</label>
+                    <select id="invPaid">
+                        <option value="true">Paid</option>
+                        <option value="false">Unpaid</option>
+                    </select>
+                </div>
+            </div>
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Payment Method</label>
+                    <select id="invMethod">
+                        <option value="">Select</option>
+                        <option>Credit Card</option>
+                        <option>Debit Card</option>
+                        <option>Cash</option>
+                        <option>Insurance</option>
+                        <option>Bank Transfer</option>
+                    </select>
+                </div>
+                <div class="db-form-group">
+                    <label>Note</label>
+                    <input type="text" id="invNote" placeholder="Optional notes">
+                </div>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:20px">
+                <button type="submit" class="db-btn db-btn-primary">Add Invoice</button>
+                <button type="button" class="db-btn db-btn-outline" onclick="closeInvoiceModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Blog Editor Modal -->
+<div class="db-modal-overlay" id="blogModal">
+    <div class="db-modal" style="max-width:720px">
+        <button class="db-modal-close" onclick="closeBlogModal()">&times;</button>
+        <h2 id="blogModalTitle">Blog Editor</h2>
+        <form onsubmit="event.preventDefault();saveBlog()">
+            <input type="hidden" id="blogId">
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Title *</label>
+                    <input type="text" id="blogTitle" required>
+                </div>
+                <div class="db-form-group">
+                    <label>Author</label>
+                    <input type="text" id="blogAuthor" placeholder="Author name">
+                </div>
+            </div>
+            <div class="db-form-row">
+                <div class="db-form-group">
+                    <label>Category</label>
+                    <select id="blogCategory">
+                        <option value="">Select category</option>
+                        <option>Oral Health</option>
+                        <option>Orthodontics</option>
+                        <option>Cosmetic Dentistry</option>
+                        <option>Surgery</option>
+                        <option>Pediatric</option>
+                    </select>
+                </div>
+                <div class="db-form-group">
+                    <label>Status</label>
+                    <select id="blogStatus">
+                        <option value="draft">Draft</option>
+                        <option value="published">Published</option>
+                    </select>
+                </div>
+            </div>
+            <div class="db-form-group">
+                <label>Content</label>
+                <div class="blog-editor-toolbar">
+                    <button type="button" onclick="execCmd('bold')"><i class="fas fa-bold"></i></button>
+                    <button type="button" onclick="execCmd('italic')"><i class="fas fa-italic"></i></button>
+                    <button type="button" onclick="execCmd('underline')"><i class="fas fa-underline"></i></button>
+                    <button type="button" onclick="execCmd('insertUnorderedList')"><i class="fas fa-list-ul"></i></button>
+                    <button type="button" onclick="execCmd('insertOrderedList')"><i class="fas fa-list-ol"></i></button>
+                    <button type="button" onclick="execCmd('formatBlock','h2')"><i class="fas fa-heading"></i></button>
+                    <button type="button" onclick="execCmd('formatBlock','p')"><i class="fas fa-paragraph"></i></button>
+                    <button type="button" onclick="execCmd('createLink',prompt('Enter URL:','https://'))"><i class="fas fa-link"></i></button>
+                </div>
+                <div class="blog-editor-content" id="blogContent" contenteditable="true"></div>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:16px">
+                <button type="submit" class="db-btn db-btn-primary"><i class="fas fa-save"></i> Save Post</button>
+                <button type="button" class="db-btn db-btn-outline" onclick="closeBlogModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Compose Email Modal -->
+<div class="db-modal-overlay" id="composeModal">
+    <div class="db-modal">
+        <button class="db-modal-close" onclick="closeComposeModal()">&times;</button>
+        <h2>Compose Email</h2>
+        <form onsubmit="event.preventDefault();sendEmail()">
+            <div class="db-form-group">
+                <label>To</label>
+                <input type="email" id="composeTo" placeholder="recipient@example.com" required>
+            </div>
+            <div class="db-form-group">
+                <label>Subject</label>
+                <input type="text" id="composeSubject" required>
+            </div>
+            <div class="db-form-group">
+                <label>Message</label>
+                <textarea id="composeBody" rows="6" required></textarea>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:16px">
+                <button type="submit" class="db-btn db-btn-primary"><i class="fas fa-paper-plane"></i> Send</button>
+                <button type="button" class="db-btn db-btn-outline" onclick="closeComposeModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
